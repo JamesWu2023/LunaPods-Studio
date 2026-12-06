@@ -1,0 +1,27 @@
+{
+  "instruction": "Use the supplied frame and selected box to identify the subject in up to four English words. Suggest exactly two distinct final screen positions in ranked order for that subject. Use only left, center or right. If the subject is ambiguous use the words selected subject. No commands, reasons or claims of movement.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "subject": {
+        "type": "string"
+      },
+      "options": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "required": [
+      "subject",
+      "options"
+    ],
+    "additionalProperties": false
+  }
+}

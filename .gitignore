@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+ios/*.xcodeproj/
+ios/DerivedData/
+*.pcap
+*.pcapng
+LunaPersonalDefaults.plist
+*-personal*.ipa
+*-personal*.zip

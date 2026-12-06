@@ -1,0 +1,17 @@
+workflows:
+  ios-unsigned-build:
+    name: LunaPods Studio Unsigned iOS Build
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+      node: 20
+    scripts:
+      - name: Run Node.js bridge & protocol tests
+        script: npm test
+      - name: Generate Xcode project and build unsigned IPA
+        script: |
+          brew install xcodegen || true
+          bash ios/build-unsigned-ipa.sh
+    artifacts:
+      - build/ios/*.ipa

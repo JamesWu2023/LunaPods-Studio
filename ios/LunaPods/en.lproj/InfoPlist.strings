@@ -1,0 +1,8 @@
+"NSPhotoLibraryAddUsageDescription" = "Save your selected photos and edited copies to Photos.";
+"NSLocationWhenInUseUsageDescription" = "When enabled, your approximate shooting location helps distinguish similar landmarks.";
+"NSCameraUsageDescription" = "The acoustic map uses the rear camera for depth and colour. You can choose to send a frame for recognition.";
+"NSMicrophoneUsageDescription" = "Use your headset or phone microphone for on-device camera, head tracking and acoustic map commands.";
+"NSSpeechRecognitionUsageDescription" = "Recognise camera and acoustic map commands on this iPhone.";
+"NSMotionUsageDescription" = "Use AirPods head motion for gimbal control and spatial listening. The iPhone can provide a body reference.";
+"NSLocalNetworkUsageDescription" = "Connect to Luna Ultra on the local network for live view and gimbal control.";
+

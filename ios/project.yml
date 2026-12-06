@@ -1,0 +1,108 @@
+name: LunaPods
+options:
+  developmentLanguage: en
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  SAMKit:
+    url: https://github.com/john-rocky/SamKit.git
+    revision: a4f7866c0b009628ece6c0c3e72a86ece0405463
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+targets:
+  LunaPods:
+    type: application
+    platform: iOS
+    dependencies:
+      - package: SAMKit
+        product: SAMKit
+      - package: SAMKit
+        product: SAMKitGrounding
+    sources:
+      - path: LunaPods
+        excludes:
+          - Info.plist
+          - StationWeb
+          - App/SubjectAppearance.swift
+          - Core/PersonIdentity.swift
+          - Core/SubjectPatches.swift
+          - Core/SubjectSignature.swift
+          - Core/SubjectTracklet.swift
+          - Core/ZoomIdentity.swift
+          - LunaPersonIdentity.mlmodel
+          - LunaPersonIdentity-LICENSE.txt
+      - path: LunaPods/StationWeb
+        type: folder
+        buildPhase: resources
+    info:
+      path: LunaPods/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: en
+        CFBundleDisplayName: LunaPods
+        CFBundleShortVersionString: 0.8.18
+        CFBundleVersion: "64"
+        LunaPersonalDefaultsVersion: 1
+        NSPhotoLibraryAddUsageDescription: Save your selected photos and edited copies to Photos.
+        NSLocationWhenInUseUsageDescription: When enabled, your approximate shooting location helps distinguish similar landmarks.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSLocationDefaultAccuracyReduced: true
+        LSRequiresIPhoneOS: true
+        NSCameraUsageDescription: The acoustic map uses the rear camera for depth and colour. You can choose to send a frame for recognition.
+        NSMicrophoneUsageDescription: Use your headset or phone microphone for on-device camera, head tracking and acoustic map commands.
+        NSSpeechRecognitionUsageDescription: Recognise camera and acoustic map commands on this iPhone.
+        NSMotionUsageDescription: Use AirPods head motion for gimbal control and spatial listening. The iPhone can provide a body reference.
+        NSLocalNetworkUsageDescription: Connect to Luna Ultra on the local network for live view and gimbal control.
+        UIBackgroundModes:
+          - audio
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.LunaPods
+        PRODUCT_NAME: LunaPods
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+  LunaPodsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: LunaPodsTests
+    dependencies:
+      - target: LunaPods
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.LunaPodsTests
+        GENERATE_INFOPLIST_FILE: YES
+  LunaPodsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - LunaPodsUITests
+      - LunaPods/Services/LunaUcd2Protocol.swift
+    dependencies:
+      - target: LunaPods
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.LunaPodsUITests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  LunaPods:
+    build:
+      targets:
+        LunaPods: all
+    run:
+      config: Debug
+    test:
+      targets:
+        - LunaPodsTests
+        - LunaPodsUITests

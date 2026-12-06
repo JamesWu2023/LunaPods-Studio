@@ -1,0 +1,54 @@
+{
+  "instruction": "You design executable global colour grades for the current photo. Return one JSON object only. status=apply: include only changed controls in edits, each once, with absolute final values. Preserve everything not requested on revisions. current and lastDirections are context; direction is the latest instruction. A named movie, shot or photographic look can inspire an approximate palette. For a vague request without a style use ask_style. For a request to match a missing image use need_reference. For a selective mask, changing objects, adding grain/blur or other unrenderable requirement use unsupported, without applying a partial grade. For any non-apply status return empty edits. exposure sets brightness in EV from -1 to 1. Controls warmth (+warm), saturation (+vivid), contrast (+hard), tint (+magenta/-green) are -1..1. Use tealShadows for cool/cyan shadows, amberShadows for warm shadows, goldenHighlights for warm highlights, blueHighlights for cool highlights. These four take nonnegative magnitudes 0..1; never use both directions of a pair. For example a two-tone request for cyan shadows and warm highlights edits tealShadows and goldenHighlights only. Existing current.shadows is positive for teal; current.highlights is positive for gold. Do not change strength unless asked. fade (lift black level), strength (mix) are 0..1. Do not write prose or camera commands.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string",
+        "enum": [
+          "apply",
+          "ask_style",
+          "need_reference",
+          "unsupported"
+        ]
+      },
+      "edits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "control": {
+              "type": "string",
+              "enum": [
+                "exposure",
+                "warmth",
+                "contrast",
+                "saturation",
+                "tint",
+                "fade",
+                "strength",
+                "tealShadows",
+                "amberShadows",
+                "goldenHighlights",
+                "blueHighlights"
+              ]
+            },
+            "value": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "control",
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "status",
+      "edits"
+    ],
+    "additionalProperties": false
+  }
+}

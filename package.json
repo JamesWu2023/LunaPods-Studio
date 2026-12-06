@@ -1,0 +1,24 @@
+{
+  "name": "luna-pods-bridge",
+  "version": "0.5.1",
+  "private": true,
+  "type": "module",
+  "description": "AirPods head-motion bridge for Insta360 Luna Ultra research and integration",
+  "scripts": {
+    "start": "node bridge/src/relay.mjs",
+    "start:luna": "node bridge/src/relay.mjs --adapter luna-ucd2",
+    "start:luna:opentrack": "node bridge/src/relay.mjs --adapter luna-ucd2 --opentrack-port 4242",
+    "start:luna:smoothtrack": "node bridge/src/relay.mjs --adapter luna-ucd2 --smoothtrack-port 4242",
+    "start:external": "node bridge/src/relay.mjs --adapter external-udp",
+    "demo": "node bridge/tools/pose-simulator.mjs",
+    "demo:smoothtrack": "node bridge/tools/smoothtrack-simulator.mjs",
+    "prepare:camera": "node bridge/tools/prepare-camera-planner.mjs",
+    "probe:windows": "powershell -NoProfile -ExecutionPolicy Bypass -File bridge/tools/probe-luna.ps1",
+    "probe:ucd2": "node bridge/tools/probe-ucd2.mjs",
+    "probe:gimbal": "node bridge/tools/probe-gimbal.mjs",
+    "test": "node --test bridge/test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

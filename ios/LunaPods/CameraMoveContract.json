@@ -1,0 +1,67 @@
+{
+  "instruction": "Design one continuous camera move with pan/tilt and optional zoom. Relative yaw right and pitch up are positive. If zoom is requested, set absolute zoom=1..15 on every frame and optionally use zoomEasing linear, easeIn, easeOut, or easeInOut. Easing on the first point applies to the complete zoom ramp; otherwise easing at a point applies to the incoming segment. Pure zoom is supported. Reject dolly, orbit, parallax translation, roll, and cuts with supported=false. When previousPath is supplied, preserve unspecified motion and timing. Use 2 to 20 keyframes; first time/yaw/pitch=0; end at 1..12s; abs yaw<=60, pitch<=35; pan/tilt speed<=30 deg/s and zoom rate<=6x/s. Prefer two to five decisive keyframes. Return no frames for unsupported requests.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "supported": {
+        "type": "boolean"
+      },
+      "frames": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "time": {
+              "type": "number"
+            },
+            "yaw": {
+              "type": "number"
+            },
+            "pitch": {
+              "type": "number"
+            },
+            "zoom": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "zoomEasing": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "linear",
+                    "easeIn",
+                    "easeOut",
+                    "easeInOut"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "time",
+            "yaw",
+            "pitch",
+            "zoom",
+            "zoomEasing"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "supported",
+      "frames"
+    ],
+    "additionalProperties": false
+  }
+}

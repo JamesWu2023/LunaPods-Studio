@@ -1,0 +1,1 @@
+The PEM certificate and private key in this directory are disposable test-only fixtures generated for the local HTTPS pinning integration test. They are not a phone identity or production credentials. Never reuse them outside tests.

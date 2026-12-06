@@ -1,0 +1,157 @@
+name: Build unsigned iOS IPA
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-ios-unsigned-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build LunaPods unsigned IPA
+    runs-on: macos-15-intel
+    timeout-minutes: 35
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Run iOS protocol and controller tests
+        working-directory: ios
+        run: |
+          device_id="$(xcrun simctl list devices available -j | python3 -c 'import json,sys; data=json.load(sys.stdin); print(next(device["udid"] for runtime,devices in data["devices"].items() if ".iOS-" in runtime for device in devices if device["isAvailable"] and device["name"].startswith("iPhone")))')"
+          test -n "$device_id"
+          xcodebuild \
+            -project LunaPods.xcodeproj \
+            -scheme LunaPods \
+            -configuration Debug \
+            -parallel-testing-enabled NO \
+            -resultBundlePath "$RUNNER_TEMP/Viewfinder.xcresult" \
+            -destination "platform=iOS Simulator,id=$device_id" \
+            test
+
+      - name: Report simulator crash reason
+        if: failure()
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          base = pathlib.Path.home() / "Library/Logs/DiagnosticReports"
+          for file in sorted(base.glob("LunaPods*.ips"), key=lambda p: p.stat().st_mtime)[-3:]:
+              try:
+                  report = json.loads(file.read_text().split("\n", 1)[1])
+                  print(file.name, report.get("exception"), report.get("termination"), report.get("asi"))
+                  threads = report.get("threads", [])
+                  crashed = next((t for t in threads if t.get("triggered")), {})
+                  print([f.get("symbol", f.get("imageOffset")) for f in crashed.get("frames", [])[:15]])
+              except (ValueError, IndexError, OSError):
+                  print("Crash report unavailable:", file.name)
+          PY
+
+      - name: Export simulator viewfinder screenshots
+        if: always()
+        continue-on-error: true
+        run: |
+          dir="$RUNNER_TEMP/ViewfinderScreens"
+          xcrun xcresulttool export attachments --path "$RUNNER_TEMP/Viewfinder.xcresult" --output-path "$dir"
+          python3 - "$dir" <<'PY'
+          import base64, json, subprocess, sys
+          from pathlib import Path
+          folder = Path(sys.argv[1])
+          for test in json.loads((folder / "manifest.json").read_text()):
+              for a in test.get("attachments", []):
+                  name = a.get("suggestedHumanReadableName", "")
+                  tag = next((v for v in ("PortraitViewfinder", "EnglishLibrary", "SavedFrameLibrary", "LandscapeRecording", "AcousticPractice", "AcousticComparison") if v in name), None)
+                  if tag:
+                      jpeg = folder / (tag + ".jpg")
+                      subprocess.run(["sips", "-s", "format", "jpeg", "-Z", "1000", str(folder / a["exportedFileName"]), "--out", str(jpeg)], check=True)
+                      encoded = base64.b64encode(jpeg.read_bytes()).decode("ascii")
+                      for i in range(0, len(encoded), 192):
+                          print(tag + "_B64:" + encoded[i:i+192])
+          PY
+
+      - name: Build unsigned iPhone app
+        working-directory: ios
+        run: |
+          xcodebuild \
+            -project LunaPods.xcodeproj \
+            -scheme LunaPods \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/LunaPodsDerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            DEVELOPMENT_TEAM='' \
+            clean build
+
+      - name: Package unsigned IPA
+        run: |
+          app_path="$RUNNER_TEMP/LunaPodsDerivedData/Build/Products/Release-iphoneos/LunaPods.app"
+          test -d "$app_path"
+          mkdir -p "$RUNNER_TEMP/LunaPodsPayload/Payload"
+          cp -R "$app_path" "$RUNNER_TEMP/LunaPodsPayload/Payload/LunaPods.app"
+          cd "$RUNNER_TEMP/LunaPodsPayload"
+          /usr/bin/zip -qry "$RUNNER_TEMP/LunaPods-unsigned.ipa" Payload
+          test -s "$RUNNER_TEMP/LunaPods-unsigned.ipa"
+
+      - name: Validate IPA structure
+        run: |
+          /usr/bin/unzip -t "$RUNNER_TEMP/LunaPods-unsigned.ipa"
+          /usr/bin/unzip -Z1 "$RUNNER_TEMP/LunaPods-unsigned.ipa" | grep -qx 'Payload/LunaPods.app/Info.plist'
+          plist="$RUNNER_TEMP/LunaPodsDerivedData/Build/Products/Release-iphoneos/LunaPods.app/Info.plist"
+          /usr/bin/plutil -extract CFBundleVersion raw -expect string "$plist" >/dev/null
+          test -n "$(/usr/libexec/PlistBuddy -c 'Print :NSCameraUsageDescription' "$plist")"
+          test -n "$(/usr/libexec/PlistBuddy -c 'Print :NSMotionUsageDescription' "$plist")"
+          test -n "$(/usr/libexec/PlistBuddy -c 'Print :NSLocalNetworkUsageDescription' "$plist")"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" = '0.8.12'
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = '22'
+          test -n "$(/usr/libexec/PlistBuddy -c 'Print :NSMicrophoneUsageDescription' "$plist")"
+          test -n "$(/usr/libexec/PlistBuddy -c 'Print :NSSpeechRecognitionUsageDescription' "$plist")"
+          /usr/libexec/PlistBuddy -c 'Print :UIBackgroundModes' "$plist" | grep -q audio
+          ! grep -q 'self.startTracking()' ios/LunaPods/App/TrackingViewModel.swift
+          grep -q 'stopLiveStream' ios/LunaPods/Services/LunaDirectService.swift
+          grep -q 'gimbalRecenter' ios/LunaPods/Services/LunaDirectService.swift
+          grep -q 'maxCommand = 70' ios/LunaPods/Core/GimbalMotionController.swift
+          grep -q 'NeutralReturnDetector' ios/LunaPods/Services/LunaDirectService.swift
+          grep -q 'MotionQuaternion' ios/LunaPods/Core/HeadPoseProcessor.swift
+          grep -q 'DeviceMotionService' ios/LunaPods/App/TrackingViewModel.swift
+          ! grep -q 'startMotorLearning' ios/LunaPods/Services/LunaDirectService.swift
+
+      - name: Upload unsigned test IPA
+        id: upload_ipa
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: LunaPods-0.8.12-test
+          path: ${{ runner.temp }}/LunaPods-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 3
+
+      - name: Preserve test IPA if artifact storage is unavailable
+        if: steps.upload_ipa.outcome == 'failure'
+        run: |
+          python3 - "$RUNNER_TEMP/LunaPods-unsigned.ipa" <<'PY'
+          import base64
+          import hashlib
+          import sys
+          from pathlib import Path
+
+          data = Path(sys.argv[1]).read_bytes()
+          print("LUNAPODS_IPA_SHA256:" + hashlib.sha256(data).hexdigest())
+          encoded = base64.b64encode(data).decode("ascii")
+          for offset in range(0, len(encoded), 192):
+              print("LUNAPODS_IPA_B64:" + encoded[offset:offset + 192])
+          PY

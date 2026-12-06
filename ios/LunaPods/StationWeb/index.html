@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#121214">
+  <title>LunaPods · Camera station</title>
+  <link rel="stylesheet" href="/station.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail" aria-label="LunaPods">
+      <a class="brand" href="/" aria-label="LunaPods camera station home">
+        <span class="brand-mark"><span></span><span></span></span>
+        <span class="brand-name">LunaPods</span>
+      </a>
+      <div class="rail-divider"></div>
+      <nav class="rail-nav" aria-label="Workspaces">
+        <a class="rail-link active" href="#capture" aria-current="page">
+          <span class="rail-icon" aria-hidden="true">◉</span>
+          <span data-copy="capture">Capture</span>
+        </a>
+        <a class="rail-link" href="#takes">
+          <span class="rail-icon" aria-hidden="true">▤</span>
+          <span data-copy="takes">Library</span>
+          <span class="rail-count" id="take-count">0</span>
+        </a>
+      </nav>
+      <div class="rail-bottom" hidden>
+        <span class="rail-device" id="rail-dot"></span>
+        <span class="rail-foot-label" id="rail-status">Offline</span>
+      </div>
+    </aside>
+
+    <main class="main" id="capture">
+      <header class="topbar">
+        <h1 id="workspace-title" tabindex="-1">Camera station</h1>
+        <div class="topbar-right">
+          <span class="connection-pill" id="connection-pill"><span class="status-dot"></span><span id="connection-label" data-copy="notConnected">Not connected</span></span>
+          <button class="pair-open" id="pair-open" type="button"><span aria-hidden="true">⌁</span><span data-copy="pairPhone">Pair iPhone</span></button>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Camera workspace">
+        <div class="view-panel panel">
+          <div class="panel-topline">
+            <div class="panel-title"><span class="live-mark" id="live-mark"></span><span data-copy="viewfinder">Viewfinder</span></div>
+            <div class="view-meta"><span id="frame-state" data-copy="waitingForPhone">Waiting for iPhone</span></div>
+          </div>
+          <div class="view-stage" id="view-stage">
+            <img id="camera-frame" alt="Latest Luna camera preview frame" hidden>
+            <div class="frame-empty" id="frame-empty">
+              <p class="empty-title" data-copy="readyWhenYouAre">No camera preview</p>
+              <p class="empty-detail" id="empty-detail" data-copy="pairToStart">Pair your iPhone to see the camera view here.</p>
+            </div>
+            <div class="frame-overlay" id="frame-overlay" hidden>
+
+              <time id="frame-time">--:--:--</time>
+            </div>
+            <div class="stage-caption" id="stage-caption" hidden><span data-copy="previewNote">Preview refreshes about once per second</span><span class="frame-size" id="frame-format" hidden>16:9</span></div>
+          </div>
+          <div class="view-footer" hidden>
+            <div class="record-readout">
+              <span class="record-led" id="record-led"></span>
+              <div><span class="readout-label" data-copy="cameraState">CAMERA STATE</span><strong id="record-label" data-copy="unknown">Unknown</strong></div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="record-readout motion-readout">
+              <span class="motion-symbol" aria-hidden="true">↗</span>
+              <div><span class="readout-label" data-copy="moveState">CAMERA MOVE</span><strong id="move-label" data-copy="notTaught">Not taught</strong></div>
+            </div>
+            <div class="view-footer-spacer"></div>
+            <span class="sync-caption" id="sync-caption"><span class="sync-icon">↻</span><span data-copy="waitingToSync">Waiting to sync</span></span>
+          </div>
+        </div>
+
+        <aside class="control-column">
+          <details class="panel control-panel" id="move-panel">
+            <summary>Repeat a camera move</summary>
+            <div class="move-controls">
+            <div class="control-head" hidden>
+              <div><h2 data-copy="movement">Movement</h2></div>
+              <span class="step-indicator" id="mark-progress"><span class="step done" id="step-a"></span><span class="step" id="step-b"></span></span>
+            </div>
+            <p class="control-hint" id="move-hint" data-copy="moveInstruction">Aim the camera, then save the start and end positions.</p>
+            <div class="waypoints">
+              <div class="waypoint" id="waypoint-a">
+                <span class="waypoint-key">A</span><div class="waypoint-copy"><span data-copy="startPoint">Start point</span><strong id="point-a-value">—</strong></div>
+                <span class="waypoint-check" aria-hidden="true">✓</span>
+              </div>
+              <div class="waypoint-connector"><span></span></div>
+              <div class="waypoint" id="waypoint-b">
+                <span class="waypoint-key">B</span><div class="waypoint-copy"><span data-copy="endPoint">End point</span><strong id="point-b-value">—</strong></div>
+                <span class="waypoint-check" aria-hidden="true">✓</span>
+              </div>
+            </div>
+            <button class="primary-action" id="move-action" type="button" disabled>
+              <span class="action-icon" id="move-action-icon" aria-hidden="true">＋</span>
+              <span id="move-action-label" data-copy="markStart">Mark start</span>
+              <span class="action-arrow" aria-hidden="true">↗</span>
+            </button>
+            <div class="move-secondary">
+              <label class="duration-label" for="move-duration"><span data-copy="duration">Duration</span><span class="duration-note" data-copy="seconds">seconds</span></label>
+              <div class="duration-control">
+                <button type="button" id="duration-minus" aria-label="Decrease duration" disabled>−</button>
+                <output id="duration-value" for="move-duration">5 s</output>
+                <input id="move-duration" type="range" min="1" max="20" step="1" value="5" aria-label="Move duration in seconds" disabled>
+                <button type="button" id="duration-plus" aria-label="Increase duration" disabled>＋</button>
+              </div>
+              <div class="move-actions">
+                <button class="replay-action" id="replay-action" type="button" disabled><span aria-hidden="true">↗</span><span data-copy="replayMove">Replay move</span></button>
+                <button class="replay-action stop-move" id="stop-move" type="button" disabled><span aria-hidden="true">■</span><span data-copy="stopMove">Stop move</span></button>
+              </div>
+            </div>
+            <div class="control-status" id="move-status" role="status" aria-live="polite"><span class="status-tick"></span><span data-copy="connectToEnable">Connect to enable controls</span></div>
+            </div>
+          </details>
+
+          <section class="panel record-panel">
+            <div class="record-panel-head">
+              <div><h2 data-copy="recording">Recording</h2></div>
+              <span class="record-state-tag" id="record-tag" data-copy="unknown">Unknown</span>
+            </div>
+
+            <div class="record-actions">
+              <button class="record-button start" id="record-start" type="button" disabled><span class="record-button-icon">●</span><span data-copy="startRecording">Start recording</span></button>
+              <button class="record-button stop" id="record-stop" type="button" disabled><span class="record-stop-square"></span><span data-copy="stopRecording">Stop recording</span></button>
+            </div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="takes-section" id="takes" hidden>
+        <div class="takes-heading">
+          <div><h2>On iPhone</h2></div>
+          <div class="takes-tools"><span class="takes-count" id="takes-caption" data-copy="noSavedFrames">No saved frames yet</span><button type="button" class="quiet-button" id="refresh-button" disabled><span aria-hidden="true">↻</span> <span data-copy="refresh">Refresh</span></button></div>
+        </div>
+        <div class="media-toolbar" id="media-toolbar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="media-search" type="search" aria-label="Search tags" placeholder="Search tags…"></label>
+          <select id="album-filter" aria-label="Smart album"><option value="all" data-copy="allItems">All items</option></select>
+          <select id="kind-filter" aria-label="Media type">
+            <option value="all" data-copy="allTypes">All types</option>
+            <option value="photo" data-copy="photos">Photos</option>
+            <option value="video" data-copy="videos">Videos</option>
+          </select>
+          <button type="button" class="filter-pill" id="favorite-filter" aria-pressed="false" data-copy="favorites">Favorites</button>
+          <button type="button" class="filter-pill" id="untagged-filter" aria-pressed="false" data-copy="untagged">Untagged</button>
+          <div class="toolbar-spacer"></div>
+          <button type="button" class="quiet-button" id="select-visible" disabled data-copy="selectVisible">Select visible</button>
+          <button type="button" class="batch-button" id="download-selected" disabled><span aria-hidden="true">↓</span> <span data-copy="downloadSelected">Download selected</span> <span class="selection-count" id="selection-count">0</span></button>
+        </div>
+        <div class="take-grid" id="take-grid">
+          <div class="takes-empty" id="takes-empty">
+            <span class="empty-stack" aria-hidden="true">▧</span>
+            <span data-copy="takesExplain">Save a frame from the iPhone to review or download it here.</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bottomline" hidden>
+        <span><span class="privacy-shield" aria-hidden="true">◈</span><span data-copy="localOnly">Connected directly to your iPhone.</span></span>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="pair-dialog" id="pair-dialog">
+    <form method="dialog" class="dialog-close-row"><button class="icon-button" value="cancel" aria-label="Close dialog">×</button></form>
+    <h2 data-copy="pairTitle">Connect your iPhone</h2>
+    <p class="dialog-lead" data-copy="pairHint">Keep LunaPods open on the iPhone and enter the pairing code shown in the app.</p>
+    <p class="certificate-note"><span class="certificate-icon" aria-hidden="true">⌑</span><span data-copy="certificateCheck">Before entering the code, inspect this page’s certificate and compare its SHA-256 fingerprint with the one shown in LunaPods. Continue only if they match.</span></p>
+    <form id="pair-form" novalidate>
+      <label class="field-label" for="pair-code" data-copy="eightDigitCode">8-digit pairing code</label>
+      <input id="pair-code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{8}" maxlength="8" placeholder="12345678" required>
+      <p class="form-error" id="pair-error" role="alert"></p>
+      <div class="dialog-actions"><button class="quiet-button" id="pair-cancel" type="button" data-copy="cancel">Cancel</button><button class="pair-submit" type="submit" data-copy="connect">Connect <span aria-hidden="true">↗</span></button></div>
+    </form>
+  </dialog>
+
+  <script src="/station.js" defer></script>
+</body>
+</html>
