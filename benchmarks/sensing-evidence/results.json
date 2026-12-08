@@ -1,0 +1,1419 @@
+{
+  "schema_version": 1,
+  "archive": {
+    "files_by_format": {
+      "jpeg": 592,
+      "dng": 348
+    },
+    "model_verified_files": {
+      "jpeg": 592,
+      "dng": 348
+    },
+    "exclusions": {},
+    "files_with_metadata_parser_warning": {
+      "jpeg": 112
+    },
+    "capture_formats": {
+      "jpeg_only": 244,
+      "matched_raw_jpeg": 348
+    },
+    "unique_retained_captures": 592,
+    "calendar_span_days": 20,
+    "active_dates": 19,
+    "dates_without_retained_capture": 1,
+    "retained_with_subseconds": 0,
+    "retained_with_utc_offset": 0,
+    "seven_day_windows": 14,
+    "most_active_seven_day_window": {
+      "start": "2026-08-24",
+      "days_with_captures": 7,
+      "captures": 396
+    },
+    "complete_nonoverlapping_weeks": [
+      {
+        "start": "2026-08-24",
+        "days_with_captures": 7,
+        "captures": 396,
+        "with_raw": 348
+      },
+      {
+        "start": "2026-08-31",
+        "days_with_captures": 7,
+        "captures": 112,
+        "with_raw": 0
+      }
+    ],
+    "largest_one_day_share": 0.1655,
+    "daily": [
+      {
+        "date": "2026-08-24",
+        "captures": 31,
+        "formats": {
+          "jpeg_only": 5,
+          "matched_raw_jpeg": 26
+        },
+        "shutter_ms": {
+          "n": 31,
+          "minimum": 0.432,
+          "p50": 29.995,
+          "p95": 104.994,
+          "maximum": 109.993
+        },
+        "iso": {
+          "n": 31,
+          "minimum": 102.0,
+          "p50": 333.0,
+          "p95": 843.5,
+          "maximum": 869.0
+        },
+        "exposure_bias_ev": {
+          "n": 31,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 31,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 31,
+          "minimum": 2.13,
+          "p50": 5.408,
+          "p95": 10.851,
+          "maximum": 12.614
+        },
+        "within_day_gap_s": {
+          "n": 30,
+          "minimum": 2.0,
+          "p50": 69.0,
+          "p95": 9474.15,
+          "maximum": 12514.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-25",
+        "captures": 98,
+        "formats": {
+          "matched_raw_jpeg": 97,
+          "jpeg_only": 1
+        },
+        "shutter_ms": {
+          "n": 98,
+          "minimum": 0.508,
+          "p50": 29.999,
+          "p95": 71.49,
+          "maximum": 599.994
+        },
+        "iso": {
+          "n": 98,
+          "minimum": 100.0,
+          "p50": 786.0,
+          "p95": 4553.75,
+          "maximum": 6375.0
+        },
+        "exposure_bias_ev": {
+          "n": 98,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 98,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 98,
+          "minimum": -3.257,
+          "p50": 3.889,
+          "p95": 8.142,
+          "maximum": 12.61
+        },
+        "within_day_gap_s": {
+          "n": 97,
+          "minimum": 1.0,
+          "p50": 16.0,
+          "p95": 2896.8,
+          "maximum": 30933.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-26",
+        "captures": 83,
+        "formats": {
+          "matched_raw_jpeg": 83
+        },
+        "shutter_ms": {
+          "n": 83,
+          "minimum": 4.374,
+          "p50": 29.999,
+          "p95": 39.999,
+          "maximum": 39.999
+        },
+        "iso": {
+          "n": 83,
+          "minimum": 160.0,
+          "p50": 722.0,
+          "p95": 1667.5,
+          "maximum": 2225.0
+        },
+        "exposure_bias_ev": {
+          "n": 83,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 83,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 83,
+          "minimum": 2.286,
+          "p50": 4.207,
+          "p95": 7.472,
+          "maximum": 9.159
+        },
+        "within_day_gap_s": {
+          "n": 82,
+          "minimum": 1.0,
+          "p50": 15.0,
+          "p95": 189.85,
+          "maximum": 24290.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-27",
+        "captures": 75,
+        "formats": {
+          "matched_raw_jpeg": 75
+        },
+        "shutter_ms": {
+          "n": 75,
+          "minimum": 0.821,
+          "p50": 39.994,
+          "p95": 49.999,
+          "maximum": 49.999
+        },
+        "iso": {
+          "n": 75,
+          "minimum": 161.0,
+          "p50": 1056.0,
+          "p95": 3215.0,
+          "maximum": 4850.0
+        },
+        "exposure_bias_ev": {
+          "n": 75,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 75,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 75,
+          "minimum": 0.722,
+          "p50": 3.243,
+          "p95": 6.015,
+          "maximum": 11.563
+        },
+        "within_day_gap_s": {
+          "n": 74,
+          "minimum": 1.0,
+          "p50": 20.0,
+          "p95": 4520.35,
+          "maximum": 14477.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-28",
+        "captures": 70,
+        "formats": {
+          "matched_raw_jpeg": 67,
+          "jpeg_only": 3
+        },
+        "shutter_ms": {
+          "n": 70,
+          "minimum": 0.304,
+          "p50": 39.988,
+          "p95": 49.999,
+          "maximum": 49.999
+        },
+        "iso": {
+          "n": 70,
+          "minimum": 100.0,
+          "p50": 887.5,
+          "p95": 1930.0,
+          "maximum": 2763.0
+        },
+        "exposure_bias_ev": {
+          "n": 70,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 70,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 70,
+          "minimum": 1.534,
+          "p50": 3.276,
+          "p95": 11.784,
+          "maximum": 13.339
+        },
+        "within_day_gap_s": {
+          "n": 69,
+          "minimum": 1.0,
+          "p50": 17.0,
+          "p95": 3046.0,
+          "maximum": 12579.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-29",
+        "captures": 25,
+        "formats": {
+          "jpeg_only": 25
+        },
+        "shutter_ms": {
+          "n": 25,
+          "minimum": 8.862,
+          "p50": 19.999,
+          "p95": 29.997,
+          "maximum": 29.999
+        },
+        "iso": {
+          "n": 25,
+          "minimum": 105.0,
+          "p50": 1594.0,
+          "p95": 1600.0,
+          "maximum": 1600.0
+        },
+        "exposure_bias_ev": {
+          "n": 25,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 25,
+          "minimum": 1.8,
+          "p50": 1.8,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 25,
+          "minimum": 2.755,
+          "p50": 3.603,
+          "p95": 5.122,
+          "maximum": 8.444
+        },
+        "within_day_gap_s": {
+          "n": 24,
+          "minimum": 5.0,
+          "p50": 17.5,
+          "p95": 963.05,
+          "maximum": 5669.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-30",
+        "captures": 14,
+        "formats": {
+          "jpeg_only": 14
+        },
+        "shutter_ms": {
+          "n": 14,
+          "minimum": 9.99,
+          "p50": 19.992,
+          "p95": 29.999,
+          "maximum": 29.999
+        },
+        "iso": {
+          "n": 14,
+          "minimum": 459.0,
+          "p50": 809.0,
+          "p95": 1371.75,
+          "maximum": 1388.0
+        },
+        "exposure_bias_ev": {
+          "n": 14,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 14,
+          "minimum": 1.8,
+          "p50": 1.8,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 14,
+          "minimum": 3.264,
+          "p50": 5.153,
+          "p95": 5.462,
+          "maximum": 5.493
+        },
+        "within_day_gap_s": {
+          "n": 13,
+          "minimum": 3.0,
+          "p50": 8.0,
+          "p95": 37.2,
+          "maximum": 48.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-08-31",
+        "captures": 23,
+        "formats": {
+          "jpeg_only": 23
+        },
+        "shutter_ms": {
+          "n": 23,
+          "minimum": 19.992,
+          "p50": 29.999,
+          "p95": 49.999,
+          "maximum": 49.999
+        },
+        "iso": {
+          "n": 23,
+          "minimum": 797.0,
+          "p50": 1113.0,
+          "p95": 2396.3,
+          "maximum": 3300.0
+        },
+        "exposure_bias_ev": {
+          "n": 23,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 23,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 23,
+          "minimum": 1.278,
+          "p50": 3.484,
+          "p95": 4.055,
+          "maximum": 4.515
+        },
+        "within_day_gap_s": {
+          "n": 22,
+          "minimum": 1.0,
+          "p50": 21.0,
+          "p95": 101.45,
+          "maximum": 295.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-01",
+        "captures": 14,
+        "formats": {
+          "jpeg_only": 14
+        },
+        "shutter_ms": {
+          "n": 14,
+          "minimum": 10.0,
+          "p50": 19.999,
+          "p95": 33.499,
+          "maximum": 39.999
+        },
+        "iso": {
+          "n": 14,
+          "minimum": 258.0,
+          "p50": 473.0,
+          "p95": 761.3,
+          "maximum": 981.0
+        },
+        "exposure_bias_ev": {
+          "n": 14,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 14,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 14,
+          "minimum": 3.35,
+          "p50": 5.088,
+          "p95": 7.083,
+          "maximum": 7.276
+        },
+        "within_day_gap_s": {
+          "n": 13,
+          "minimum": 2.0,
+          "p50": 20.0,
+          "p95": 206.2,
+          "maximum": 322.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-02",
+        "captures": 2,
+        "formats": {
+          "jpeg_only": 2
+        },
+        "shutter_ms": {
+          "n": 2,
+          "minimum": 29.99,
+          "p50": 39.995,
+          "p95": 48.999,
+          "maximum": 49.999
+        },
+        "iso": {
+          "n": 2,
+          "minimum": 509.0,
+          "p50": 1679.5,
+          "p95": 2732.95,
+          "maximum": 2850.0
+        },
+        "exposure_bias_ev": {
+          "n": 2,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 2,
+          "minimum": 1.8,
+          "p50": 1.9,
+          "p95": 1.99,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 2,
+          "minimum": 1.489,
+          "p50": 2.948,
+          "p95": 4.262,
+          "maximum": 4.408
+        },
+        "within_day_gap_s": {
+          "n": 1,
+          "minimum": 18209.0,
+          "p50": 18209.0,
+          "p95": 18209.0,
+          "maximum": 18209.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-03",
+        "captures": 13,
+        "formats": {
+          "jpeg_only": 13
+        },
+        "shutter_ms": {
+          "n": 13,
+          "minimum": 16.653,
+          "p50": 19.999,
+          "p95": 29.999,
+          "maximum": 29.999
+        },
+        "iso": {
+          "n": 13,
+          "minimum": 1113.0,
+          "p50": 1594.0,
+          "p95": 1594.0,
+          "maximum": 1594.0
+        },
+        "exposure_bias_ev": {
+          "n": 13,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 13,
+          "minimum": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 13,
+          "minimum": 3.064,
+          "p50": 3.649,
+          "p95": 3.755,
+          "maximum": 3.913
+        },
+        "within_day_gap_s": {
+          "n": 12,
+          "minimum": 3.0,
+          "p50": 44.5,
+          "p95": 103.7,
+          "maximum": 118.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-04",
+        "captures": 14,
+        "formats": {
+          "jpeg_only": 14
+        },
+        "shutter_ms": {
+          "n": 14,
+          "minimum": 16.653,
+          "p50": 19.999,
+          "p95": 29.999,
+          "maximum": 29.999
+        },
+        "iso": {
+          "n": 14,
+          "minimum": 894.0,
+          "p50": 1572.0,
+          "p95": 1594.0,
+          "maximum": 1594.0
+        },
+        "exposure_bias_ev": {
+          "n": 14,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 14,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 14,
+          "minimum": 3.328,
+          "p50": 3.693,
+          "p95": 3.944,
+          "maximum": 4.0
+        },
+        "within_day_gap_s": {
+          "n": 13,
+          "minimum": 3.0,
+          "p50": 13.0,
+          "p95": 85.2,
+          "maximum": 111.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-05",
+        "captures": 44,
+        "formats": {
+          "jpeg_only": 44
+        },
+        "shutter_ms": {
+          "n": 44,
+          "minimum": 0.526,
+          "p50": 10.0,
+          "p95": 39.999,
+          "maximum": 39.999
+        },
+        "iso": {
+          "n": 44,
+          "minimum": 100.0,
+          "p50": 342.0,
+          "p95": 1222.15,
+          "maximum": 1456.0
+        },
+        "exposure_bias_ev": {
+          "n": 44,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 44,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 44,
+          "minimum": 3.367,
+          "p50": 6.813,
+          "p95": 11.556,
+          "maximum": 12.574
+        },
+        "within_day_gap_s": {
+          "n": 43,
+          "minimum": 3.0,
+          "p50": 13.0,
+          "p95": 810.0,
+          "maximum": 18399.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-06",
+        "captures": 2,
+        "formats": {
+          "jpeg_only": 2
+        },
+        "shutter_ms": {
+          "n": 2,
+          "minimum": 19.992,
+          "p50": 19.995,
+          "p95": 19.999,
+          "maximum": 19.999
+        },
+        "iso": {
+          "n": 2,
+          "minimum": 1476.0,
+          "p50": 1535.0,
+          "p95": 1588.1,
+          "maximum": 1594.0
+        },
+        "exposure_bias_ev": {
+          "n": 2,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 2,
+          "minimum": 1.8,
+          "p50": 1.9,
+          "p95": 1.99,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 2,
+          "minimum": 3.457,
+          "p50": 3.553,
+          "p95": 3.64,
+          "maximum": 3.649
+        },
+        "within_day_gap_s": {
+          "n": 1,
+          "minimum": 20.0,
+          "p50": 20.0,
+          "p95": 20.0,
+          "maximum": 20.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-07",
+        "captures": 14,
+        "formats": {
+          "jpeg_only": 14
+        },
+        "shutter_ms": {
+          "n": 14,
+          "minimum": 19.999,
+          "p50": 44.995,
+          "p95": 49.999,
+          "maximum": 49.999
+        },
+        "iso": {
+          "n": 14,
+          "minimum": 584.0,
+          "p50": 1594.0,
+          "p95": 5567.5,
+          "maximum": 6250.0
+        },
+        "exposure_bias_ev": {
+          "n": 14,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 14,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 14,
+          "minimum": 0.356,
+          "p50": 2.334,
+          "p95": 5.03,
+          "maximum": 5.098
+        },
+        "within_day_gap_s": {
+          "n": 13,
+          "minimum": 16.0,
+          "p50": 57.0,
+          "p95": 11544.4,
+          "maximum": 28702.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-08",
+        "captures": 36,
+        "formats": {
+          "jpeg_only": 36
+        },
+        "shutter_ms": {
+          "n": 36,
+          "minimum": 1.479,
+          "p50": 2.446,
+          "p95": 29.999,
+          "maximum": 39.999
+        },
+        "iso": {
+          "n": 36,
+          "minimum": 100.0,
+          "p50": 101.0,
+          "p95": 708.5,
+          "maximum": 1700.0
+        },
+        "exposure_bias_ev": {
+          "n": 36,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 36,
+          "minimum": 1.8,
+          "p50": 1.8,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 36,
+          "minimum": 2.556,
+          "p50": 10.369,
+          "p95": 10.907,
+          "maximum": 11.097
+        },
+        "within_day_gap_s": {
+          "n": 35,
+          "minimum": 1.0,
+          "p50": 14.0,
+          "p95": 221.2,
+          "maximum": 360.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-09",
+        "captures": 10,
+        "formats": {
+          "jpeg_only": 10
+        },
+        "shutter_ms": {
+          "n": 10,
+          "minimum": 9.99,
+          "p50": 29.999,
+          "p95": 39.999,
+          "maximum": 39.999
+        },
+        "iso": {
+          "n": 10,
+          "minimum": 360.0,
+          "p50": 579.5,
+          "p95": 1578.4,
+          "maximum": 1663.0
+        },
+        "exposure_bias_ev": {
+          "n": 10,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 10,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 10,
+          "minimum": 2.588,
+          "p50": 4.389,
+          "p95": 6.43,
+          "maximum": 6.493
+        },
+        "within_day_gap_s": {
+          "n": 9,
+          "minimum": 1.0,
+          "p50": 17.0,
+          "p95": 273.2,
+          "maximum": 354.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-10",
+        "captures": 21,
+        "formats": {
+          "jpeg_only": 21
+        },
+        "shutter_ms": {
+          "n": 21,
+          "minimum": 9.995,
+          "p50": 19.992,
+          "p95": 19.992,
+          "maximum": 19.992
+        },
+        "iso": {
+          "n": 21,
+          "minimum": 100.0,
+          "p50": 295.0,
+          "p95": 387.0,
+          "maximum": 393.0
+        },
+        "exposure_bias_ev": {
+          "n": 21,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 21,
+          "minimum": 1.8,
+          "p50": 1.8,
+          "p95": 1.8,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 21,
+          "minimum": 5.366,
+          "p50": 5.934,
+          "p95": 7.887,
+          "maximum": 8.341
+        },
+        "within_day_gap_s": {
+          "n": 20,
+          "minimum": 5.0,
+          "p50": 37.5,
+          "p95": 444.7,
+          "maximum": 1712.0
+        },
+        "same_timestamp_intervals": 0
+      },
+      {
+        "date": "2026-09-12",
+        "captures": 3,
+        "formats": {
+          "jpeg_only": 3
+        },
+        "shutter_ms": {
+          "n": 3,
+          "minimum": 29.993,
+          "p50": 29.999,
+          "p95": 29.999,
+          "maximum": 29.999
+        },
+        "iso": {
+          "n": 3,
+          "minimum": 700.0,
+          "p50": 703.0,
+          "p95": 783.1,
+          "maximum": 792.0
+        },
+        "exposure_bias_ev": {
+          "n": 3,
+          "minimum": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "aperture_f": {
+          "n": 3,
+          "minimum": 1.8,
+          "p50": 2.0,
+          "p95": 2.0,
+          "maximum": 2.0
+        },
+        "setting_ev100": {
+          "n": 3,
+          "minimum": 3.77,
+          "p50": 4.245,
+          "p95": 4.251,
+          "maximum": 4.252
+        },
+        "within_day_gap_s": {
+          "n": 2,
+          "minimum": 11.0,
+          "p50": 32.0,
+          "p95": 50.9,
+          "maximum": 53.0
+        },
+        "same_timestamp_intervals": 0
+      }
+    ]
+  },
+  "windows": [
+    {
+      "sequence": "preflight",
+      "frames": 38,
+      "first_to_last_s": 1.251,
+      "host_cadence_hz": 29.576,
+      "payload_mbit_s": 1.809,
+      "host_gap_ms": {
+        "n": 37,
+        "minimum": 3,
+        "p50": 32.0,
+        "p95": 58.4,
+        "maximum": 66
+      },
+      "camera_stamp_gap_ms": {
+        "n": 37,
+        "minimum": 33,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 34
+      },
+      "abs_gap_difference_ms": {
+        "n": 37,
+        "minimum": 1,
+        "p50": 6.0,
+        "p95": 30.2,
+        "maximum": 32
+      },
+      "host_gaps_gt_100ms": 0,
+      "camera_gaps_gt_100ms": 0,
+      "host_only_gaps_gt_100ms": 0,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 0,
+      "native_tracking_callbacks": 0,
+      "tracking_gap_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_phases": 0,
+      "zoom_ack_delay_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_readback_delay_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      }
+    },
+    {
+      "sequence": "reacquire",
+      "frames": 669,
+      "first_to_last_s": 23.069,
+      "host_cadence_hz": 28.957,
+      "payload_mbit_s": 5.871,
+      "host_gap_ms": {
+        "n": 668,
+        "minimum": 4,
+        "p50": 33.0,
+        "p95": 52.0,
+        "maximum": 838
+      },
+      "camera_stamp_gap_ms": {
+        "n": 668,
+        "minimum": 33,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 835
+      },
+      "abs_gap_difference_ms": {
+        "n": 668,
+        "minimum": 0,
+        "p50": 6.0,
+        "p95": 21.0,
+        "maximum": 30
+      },
+      "host_gaps_gt_100ms": 1,
+      "camera_gaps_gt_100ms": 1,
+      "host_only_gaps_gt_100ms": 0,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 1,
+      "native_tracking_callbacks": 578,
+      "tracking_gap_ms": {
+        "n": 577,
+        "minimum": 0,
+        "p50": 33.0,
+        "p95": 60.0,
+        "maximum": 1599
+      },
+      "zoom_phases": 15,
+      "zoom_ack_delay_ms": {
+        "n": 15,
+        "minimum": 12,
+        "p50": 23.0,
+        "p95": 45.6,
+        "maximum": 47
+      },
+      "zoom_readback_delay_ms": {
+        "n": 15,
+        "minimum": 449,
+        "p50": 463.0,
+        "p95": 501.3,
+        "maximum": 516
+      }
+    },
+    {
+      "sequence": "reacquire-cross-lens",
+      "frames": 673,
+      "first_to_last_s": 23.116,
+      "host_cadence_hz": 29.071,
+      "payload_mbit_s": 5.787,
+      "host_gap_ms": {
+        "n": 672,
+        "minimum": 0,
+        "p50": 32.0,
+        "p95": 61.0,
+        "maximum": 771
+      },
+      "camera_stamp_gap_ms": {
+        "n": 672,
+        "minimum": 26,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 767
+      },
+      "abs_gap_difference_ms": {
+        "n": 672,
+        "minimum": 0,
+        "p50": 7.0,
+        "p95": 32.0,
+        "maximum": 151
+      },
+      "host_gaps_gt_100ms": 3,
+      "camera_gaps_gt_100ms": 1,
+      "host_only_gaps_gt_100ms": 2,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 1,
+      "native_tracking_callbacks": 584,
+      "tracking_gap_ms": {
+        "n": 583,
+        "minimum": 0,
+        "p50": 32.0,
+        "p95": 66.9,
+        "maximum": 1494
+      },
+      "zoom_phases": 15,
+      "zoom_ack_delay_ms": {
+        "n": 15,
+        "minimum": 14,
+        "p50": 21.0,
+        "p95": 36.1,
+        "maximum": 41
+      },
+      "zoom_readback_delay_ms": {
+        "n": 15,
+        "minimum": 454,
+        "p50": 467.0,
+        "p95": 480.3,
+        "maximum": 481
+      }
+    },
+    {
+      "sequence": "reacquire-preflight",
+      "frames": 39,
+      "first_to_last_s": 1.25,
+      "host_cadence_hz": 30.4,
+      "payload_mbit_s": 5.14,
+      "host_gap_ms": {
+        "n": 38,
+        "minimum": 16,
+        "p50": 32.0,
+        "p95": 46.75,
+        "maximum": 53
+      },
+      "camera_stamp_gap_ms": {
+        "n": 38,
+        "minimum": 33,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 34
+      },
+      "abs_gap_difference_ms": {
+        "n": 38,
+        "minimum": 0,
+        "p50": 5.0,
+        "p95": 17.15,
+        "maximum": 20
+      },
+      "host_gaps_gt_100ms": 0,
+      "camera_gaps_gt_100ms": 0,
+      "host_only_gaps_gt_100ms": 0,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 0,
+      "native_tracking_callbacks": 0,
+      "tracking_gap_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_phases": 0,
+      "zoom_ack_delay_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_readback_delay_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      }
+    },
+    {
+      "sequence": "tracking",
+      "frames": 604,
+      "first_to_last_s": 20.895,
+      "host_cadence_hz": 28.859,
+      "payload_mbit_s": 5.71,
+      "host_gap_ms": {
+        "n": 603,
+        "minimum": 0,
+        "p50": 33.0,
+        "p95": 52.0,
+        "maximum": 860
+      },
+      "camera_stamp_gap_ms": {
+        "n": 603,
+        "minimum": 33,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 834
+      },
+      "abs_gap_difference_ms": {
+        "n": 603,
+        "minimum": 0,
+        "p50": 7.0,
+        "p95": 23.0,
+        "maximum": 121
+      },
+      "host_gaps_gt_100ms": 2,
+      "camera_gaps_gt_100ms": 1,
+      "host_only_gaps_gt_100ms": 1,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 1,
+      "native_tracking_callbacks": 556,
+      "tracking_gap_ms": {
+        "n": 555,
+        "minimum": 0,
+        "p50": 33.0,
+        "p95": 60.0,
+        "maximum": 791
+      },
+      "zoom_phases": 15,
+      "zoom_ack_delay_ms": {
+        "n": 15,
+        "minimum": 11,
+        "p50": 22.0,
+        "p95": 48.0,
+        "maximum": 48
+      },
+      "zoom_readback_delay_ms": {
+        "n": 15,
+        "minimum": 442,
+        "p50": 464.0,
+        "p95": 485.0,
+        "maximum": 485
+      }
+    },
+    {
+      "sequence": "transport",
+      "frames": 521,
+      "first_to_last_s": 18.205,
+      "host_cadence_hz": 28.564,
+      "payload_mbit_s": 5.426,
+      "host_gap_ms": {
+        "n": 520,
+        "minimum": 1,
+        "p50": 33.0,
+        "p95": 52.05,
+        "maximum": 846
+      },
+      "camera_stamp_gap_ms": {
+        "n": 520,
+        "minimum": 30,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 868
+      },
+      "abs_gap_difference_ms": {
+        "n": 520,
+        "minimum": 0,
+        "p50": 6.0,
+        "p95": 22.0,
+        "maximum": 70
+      },
+      "host_gaps_gt_100ms": 2,
+      "camera_gaps_gt_100ms": 1,
+      "host_only_gaps_gt_100ms": 1,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 1,
+      "native_tracking_callbacks": 0,
+      "tracking_gap_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_phases": 15,
+      "zoom_ack_delay_ms": {
+        "n": 15,
+        "minimum": 11,
+        "p50": 23.0,
+        "p95": 56.5,
+        "maximum": 67
+      },
+      "zoom_readback_delay_ms": {
+        "n": 15,
+        "minimum": 451,
+        "p50": 476.0,
+        "p95": 493.6,
+        "maximum": 502
+      }
+    },
+    {
+      "sequence": "two-targets-preflight",
+      "frames": 38,
+      "first_to_last_s": 1.213,
+      "host_cadence_hz": 30.503,
+      "payload_mbit_s": 4.433,
+      "host_gap_ms": {
+        "n": 37,
+        "minimum": 14,
+        "p50": 32.0,
+        "p95": 46.0,
+        "maximum": 54
+      },
+      "camera_stamp_gap_ms": {
+        "n": 37,
+        "minimum": 33,
+        "p50": 33.0,
+        "p95": 34.0,
+        "maximum": 34
+      },
+      "abs_gap_difference_ms": {
+        "n": 37,
+        "minimum": 1,
+        "p50": 6.0,
+        "p95": 17.4,
+        "maximum": 21
+      },
+      "host_gaps_gt_100ms": 0,
+      "camera_gaps_gt_100ms": 0,
+      "host_only_gaps_gt_100ms": 0,
+      "camera_only_gaps_gt_100ms": 0,
+      "deliberate_preview_restarts": 0,
+      "native_tracking_callbacks": 0,
+      "tracking_gap_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_phases": 0,
+      "zoom_ack_delay_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      },
+      "zoom_readback_delay_ms": {
+        "n": 0,
+        "minimum": null,
+        "p50": null,
+        "p95": null,
+        "maximum": null
+      }
+    }
+  ],
+  "iphone": [
+    {
+      "build": "49",
+      "recorded_events": 96,
+      "omitted": 0,
+      "events_by_type": {
+        "recording_started": 1,
+        "sync_mark": 2,
+        "viewfinder_frame": 92,
+        "recording_stopped": 1
+      },
+      "duration_ms": 21514.726,
+      "display_probes": 92,
+      "display_probe_gap_ms": {
+        "n": 91,
+        "minimum": 201.816,
+        "p50": 232.41,
+        "p95": 262.472,
+        "maximum": 271.124
+      }
+    }
+  ]
+}

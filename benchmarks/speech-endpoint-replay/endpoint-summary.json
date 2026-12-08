@@ -1,0 +1,3050 @@
+{
+  "protocol": "wp8-causal-endpoint-replay-v1",
+  "vad": "webrtcvad-wheels 2.0.14, mode 2, 16kHz/20ms",
+  "project_command_panel": {
+    "sources": 12,
+    "signals": 144,
+    "counts_by_policy": {
+      "180": {
+        "barge_cases": 36,
+        "barge_detected_350ms_without_false_start": 12,
+        "barge_false_before_user": 24,
+        "cases": 144,
+        "cut_in_imposed_pause": 36,
+        "false_activation_cases": 12,
+        "false_dispatch_cases": 12,
+        "hesitation_trials": 36,
+        "intact_turns": 44,
+        "intact_wait_over_800ms": 0,
+        "no_final_commit_before_next_turn_or_timeout": 0,
+        "no_user_cases": 36,
+        "premature_commit_turns": 61,
+        "turns": 120,
+        "turns_with_start": 105,
+        "intact_wait_ms": {
+          "n": 44,
+          "p50": 290,
+          "p95": 300
+        },
+        "detected_start_delay_ms": {
+          "n": 105,
+          "p50": 40,
+          "p95": 3040
+        }
+      },
+      "600": {
+        "barge_cases": 36,
+        "barge_detected_350ms_without_false_start": 12,
+        "barge_false_before_user": 24,
+        "cases": 144,
+        "cut_in_imposed_pause": 13,
+        "false_activation_cases": 12,
+        "false_dispatch_cases": 12,
+        "hesitation_trials": 36,
+        "intact_turns": 83,
+        "intact_wait_over_800ms": 0,
+        "no_final_commit_before_next_turn_or_timeout": 0,
+        "no_user_cases": 36,
+        "premature_commit_turns": 13,
+        "turns": 120,
+        "turns_with_start": 96,
+        "intact_wait_ms": {
+          "n": 83,
+          "p50": 710,
+          "p95": 720
+        },
+        "detected_start_delay_ms": {
+          "n": 96,
+          "p50": 40,
+          "p95": 100
+        }
+      },
+      "800": {
+        "barge_cases": 36,
+        "barge_detected_350ms_without_false_start": 12,
+        "barge_false_before_user": 24,
+        "cases": 144,
+        "cut_in_imposed_pause": 12,
+        "false_activation_cases": 12,
+        "false_dispatch_cases": 12,
+        "hesitation_trials": 36,
+        "intact_turns": 84,
+        "intact_wait_over_800ms": 80,
+        "no_final_commit_before_next_turn_or_timeout": 0,
+        "no_user_cases": 36,
+        "premature_commit_turns": 12,
+        "turns": 120,
+        "turns_with_start": 96,
+        "intact_wait_ms": {
+          "n": 84,
+          "p50": 910,
+          "p95": 920
+        },
+        "detected_start_delay_ms": {
+          "n": 96,
+          "p50": 40,
+          "p95": 100
+        }
+      },
+      "two_stage": {
+        "barge_cases": 36,
+        "barge_detected_350ms_without_false_start": 12,
+        "barge_false_before_user": 24,
+        "cases": 144,
+        "cut_in_imposed_pause": 3,
+        "false_activation_cases": 12,
+        "false_dispatch_cases": 12,
+        "hesitation_trials": 36,
+        "intact_turns": 73,
+        "intact_wait_over_800ms": 51,
+        "no_final_commit_before_next_turn_or_timeout": 10,
+        "no_user_cases": 36,
+        "premature_commit_turns": 8,
+        "turns": 120,
+        "turns_with_start": 90,
+        "intact_wait_ms": {
+          "n": 73,
+          "p50": 1010,
+          "p95": 1020
+        },
+        "last_phrase_provisional_ms": {
+          "n": 120,
+          "p50": 290,
+          "p95": 891
+        },
+        "detected_start_delay_ms": {
+          "n": 90,
+          "p50": 40,
+          "p95": 115
+        }
+      },
+      "raw_600": {
+        "barge_cases": 36,
+        "barge_detected_350ms_without_false_start": 0,
+        "barge_false_before_user": 36,
+        "cases": 144,
+        "cut_in_imposed_pause": 13,
+        "false_activation_cases": 36,
+        "false_dispatch_cases": 36,
+        "hesitation_trials": 36,
+        "intact_turns": 25,
+        "intact_wait_over_800ms": 0,
+        "no_final_commit_before_next_turn_or_timeout": 0,
+        "no_user_cases": 36,
+        "premature_commit_turns": 13,
+        "turns": 120,
+        "turns_with_start": 38,
+        "intact_wait_ms": {
+          "n": 25,
+          "p50": 720,
+          "p95": 720
+        },
+        "detected_start_delay_ms": {
+          "n": 38,
+          "p50": 40,
+          "p95": 1923
+        }
+      }
+    },
+    "by_scenario": {
+      "180": {
+        "plain": {
+          "cases": 12,
+          "intact_turns": 8,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 8,
+            "p50": 295,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_320": {
+          "cases": 12,
+          "cut_in_imposed_pause": 12,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 12,
+          "turns": 12,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_650": {
+          "cases": 12,
+          "cut_in_imposed_pause": 12,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 12,
+          "turns": 12,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_1000": {
+          "cases": 12,
+          "cut_in_imposed_pause": 12,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 12,
+          "turns": 12,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "quiet": {
+          "cases": 12,
+          "intact_turns": 7,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 5,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 7,
+            "p50": 240,
+            "p95": 277
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 60,
+            "p95": 174
+          }
+        },
+        "two_turns_1000": {
+          "cases": 12,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 94
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 0,
+          "cases": 12,
+          "intact_turns": 8,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 8,
+            "p50": 285,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 87
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 12,
+          "turns_with_start": 5,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 640,
+            "p95": 640
+          },
+          "detected_start_delay_ms": {
+            "n": 5,
+            "p50": 3040,
+            "p95": 3512
+          }
+        },
+        "playback_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 12,
+          "turns_with_start": 4,
+          "detected_start_delay_ms": {
+            "n": 4,
+            "p50": 3360,
+            "p95": 3594
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        }
+      },
+      "600": {
+        "plain": {
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_320": {
+          "cases": 12,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 720,
+            "p95": 724
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_650": {
+          "cases": 12,
+          "cut_in_imposed_pause": 1,
+          "hesitation_trials": 12,
+          "intact_turns": 11,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 11,
+            "p50": 710,
+            "p95": 725
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_1000": {
+          "cases": 12,
+          "cut_in_imposed_pause": 12,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 12,
+          "turns": 12,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "quiet": {
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 680,
+            "p95": 700
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 60,
+            "p95": 174
+          }
+        },
+        "two_turns_1000": {
+          "cases": 12,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 710,
+            "p95": 728
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 94
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 0,
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 705,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 87
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "playback_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "playback_only_reflective": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        }
+      },
+      "800": {
+        "plain": {
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 920,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_320": {
+          "cases": 12,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 920,
+            "p95": 924
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_650": {
+          "cases": 12,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 910,
+            "p95": 924
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_1000": {
+          "cases": 12,
+          "cut_in_imposed_pause": 12,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 12,
+          "turns": 12,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "quiet": {
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 9,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 880,
+            "p95": 900
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 60,
+            "p95": 174
+          }
+        },
+        "two_turns_1000": {
+          "cases": 12,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 23,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 910,
+            "p95": 928
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 94
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 0,
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 905,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 87
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "playback_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "playback_only_reflective": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        }
+      },
+      "two_stage": {
+        "plain": {
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 4,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 640,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 300,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_320": {
+          "cases": 12,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 1020,
+            "p95": 1024
+          },
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 300,
+            "p95": 304
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_650": {
+          "cases": 12,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 1010,
+            "p95": 1024
+          },
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 290,
+            "p95": 304
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "pause_1000": {
+          "cases": 12,
+          "cut_in_imposed_pause": 3,
+          "hesitation_trials": 12,
+          "intact_turns": 8,
+          "intact_wait_over_800ms": 8,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 8,
+            "p50": 1020,
+            "p95": 1026
+          },
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 300,
+            "p95": 304
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 78
+          }
+        },
+        "quiet": {
+          "cases": 12,
+          "intact_turns": 11,
+          "intact_wait_over_800ms": 5,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 11,
+            "p50": 620,
+            "p95": 1000
+          },
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 260,
+            "p95": 280
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 60,
+            "p95": 174
+          }
+        },
+        "two_turns_1000": {
+          "cases": 12,
+          "intact_turns": 6,
+          "intact_wait_over_800ms": 6,
+          "no_final_commit_before_next_turn_or_timeout": 9,
+          "premature_commit_turns": 1,
+          "turns": 24,
+          "turns_with_start": 16,
+          "intact_wait_ms": {
+            "n": 6,
+            "p50": 1000,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 24,
+            "p50": 290,
+            "p95": 308
+          },
+          "detected_start_delay_ms": {
+            "n": 16,
+            "p50": 40,
+            "p95": 102
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 0,
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 4,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 635,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 285,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 87
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 1,
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 490,
+            "p95": 904
+          },
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 3180,
+            "p95": 3180
+          }
+        },
+        "playback_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 12,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 1,
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 745,
+            "p95": 1136
+          },
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 3160,
+            "p95": 3160
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        }
+      },
+      "raw_600": {
+        "plain": {
+          "cases": 12,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 1,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_320": {
+          "cases": 12,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "pause_650": {
+          "cases": 12,
+          "cut_in_imposed_pause": 1,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 1,
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 1460,
+            "p95": 1460
+          }
+        },
+        "pause_1000": {
+          "cases": 12,
+          "cut_in_imposed_pause": 12,
+          "hesitation_trials": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 12,
+          "turns": 12,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 1790,
+            "p95": 1940
+          }
+        },
+        "quiet": {
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "two_turns_1000": {
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 720,
+            "p95": 724
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 30,
+            "p95": 44
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 12,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 705,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 40,
+            "p95": 76
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "playback_only": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0
+        },
+        "playback_only_reflective": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        }
+      },
+      "no_reference": {
+        "barge_single_path": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 12,
+          "turns_with_start": 0,
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 625,
+            "p95": 1054
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 1,
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 635,
+            "p95": 1065
+          },
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 3180,
+            "p95": 3180
+          }
+        },
+        "playback_only": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 12,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 12,
+          "cases": 12,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 12,
+          "turns_with_start": 1,
+          "last_phrase_provisional_ms": {
+            "n": 12,
+            "p50": 725,
+            "p95": 1154
+          },
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 3160,
+            "p95": 3160
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "no_user_cases": 12,
+          "turns": 0
+        }
+      }
+    },
+    "by_language": {
+      "180": {
+        "en": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 18,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 23,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 30,
+          "turns": 60,
+          "turns_with_start": 53,
+          "intact_wait_ms": {
+            "n": 23,
+            "p50": 300,
+            "p95": 309
+          },
+          "detected_start_delay_ms": {
+            "n": 53,
+            "p50": 40,
+            "p95": 1252
+          }
+        },
+        "zh": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 18,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 21,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 31,
+          "turns": 60,
+          "turns_with_start": 52,
+          "intact_wait_ms": {
+            "n": 21,
+            "p50": 280,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 52,
+            "p50": 40,
+            "p95": 3160
+          }
+        }
+      },
+      "600": {
+        "en": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 6,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 42,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 6,
+          "turns": 60,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 42,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 60
+          }
+        },
+        "zh": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 7,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 41,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 7,
+          "turns": 60,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 41,
+            "p50": 710,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 116
+          }
+        }
+      },
+      "800": {
+        "en": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 6,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 42,
+          "intact_wait_over_800ms": 42,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 6,
+          "turns": 60,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 42,
+            "p50": 920,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 60
+          }
+        },
+        "zh": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 6,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 42,
+          "intact_wait_over_800ms": 38,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 6,
+          "turns": 60,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 42,
+            "p50": 910,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 116
+          }
+        }
+      },
+      "two_stage": {
+        "en": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 1,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 37,
+          "intact_wait_over_800ms": 25,
+          "no_final_commit_before_next_turn_or_timeout": 5,
+          "no_user_cases": 18,
+          "premature_commit_turns": 1,
+          "turns": 60,
+          "turns_with_start": 43,
+          "intact_wait_ms": {
+            "n": 37,
+            "p50": 1010,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 60,
+            "p50": 300,
+            "p95": 731
+          },
+          "detected_start_delay_ms": {
+            "n": 43,
+            "p50": 40,
+            "p95": 60
+          }
+        },
+        "zh": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 6,
+          "barge_false_before_user": 12,
+          "cases": 72,
+          "cut_in_imposed_pause": 2,
+          "false_activation_cases": 6,
+          "false_dispatch_cases": 6,
+          "hesitation_trials": 18,
+          "intact_turns": 36,
+          "intact_wait_over_800ms": 26,
+          "no_final_commit_before_next_turn_or_timeout": 5,
+          "no_user_cases": 18,
+          "premature_commit_turns": 7,
+          "turns": 60,
+          "turns_with_start": 47,
+          "intact_wait_ms": {
+            "n": 36,
+            "p50": 1000,
+            "p95": 1022
+          },
+          "last_phrase_provisional_ms": {
+            "n": 60,
+            "p50": 290,
+            "p95": 972
+          },
+          "detected_start_delay_ms": {
+            "n": 47,
+            "p50": 40,
+            "p95": 204
+          }
+        }
+      },
+      "raw_600": {
+        "en": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 18,
+          "cases": 72,
+          "cut_in_imposed_pause": 6,
+          "false_activation_cases": 18,
+          "false_dispatch_cases": 18,
+          "hesitation_trials": 18,
+          "intact_turns": 13,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 6,
+          "turns": 60,
+          "turns_with_start": 19,
+          "intact_wait_ms": {
+            "n": 13,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 19,
+            "p50": 40,
+            "p95": 1940
+          }
+        },
+        "zh": {
+          "barge_cases": 18,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 18,
+          "cases": 72,
+          "cut_in_imposed_pause": 7,
+          "false_activation_cases": 18,
+          "false_dispatch_cases": 18,
+          "hesitation_trials": 18,
+          "intact_turns": 12,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 18,
+          "premature_commit_turns": 7,
+          "turns": 60,
+          "turns_with_start": 19,
+          "intact_wait_ms": {
+            "n": 12,
+            "p50": 705,
+            "p95": 724
+          },
+          "detected_start_delay_ms": {
+            "n": 19,
+            "p50": 40,
+            "p95": 1812
+          }
+        }
+      }
+    },
+    "frame_processing_us_p50_p95": {
+      "180": [
+        7.8,
+        85.5
+      ],
+      "600": [
+        7.8,
+        84.6
+      ],
+      "800": [
+        7.8,
+        85.0
+      ],
+      "two_stage": [
+        7.8,
+        84.6
+      ],
+      "raw_600": [
+        7.8,
+        84.3
+      ],
+      "no_reference": [
+        4.9,
+        7.4
+      ]
+    }
+  },
+  "independent_fleurs_test": {
+    "sources": 24,
+    "signals": 288,
+    "counts_by_policy": {
+      "180": {
+        "barge_cases": 72,
+        "barge_detected_350ms_without_false_start": 15,
+        "barge_false_before_user": 39,
+        "cases": 288,
+        "cut_in_imposed_pause": 72,
+        "false_activation_cases": 24,
+        "false_dispatch_cases": 24,
+        "hesitation_trials": 72,
+        "intact_turns": 83,
+        "intact_wait_over_800ms": 0,
+        "no_final_commit_before_next_turn_or_timeout": 10,
+        "no_user_cases": 72,
+        "premature_commit_turns": 139,
+        "turns": 240,
+        "turns_with_start": 221,
+        "intact_wait_ms": {
+          "n": 83,
+          "p50": 290,
+          "p95": 300
+        },
+        "detected_start_delay_ms": {
+          "n": 221,
+          "p50": 40,
+          "p95": 2700
+        }
+      },
+      "600": {
+        "barge_cases": 72,
+        "barge_detected_350ms_without_false_start": 15,
+        "barge_false_before_user": 39,
+        "cases": 288,
+        "cut_in_imposed_pause": 24,
+        "false_activation_cases": 24,
+        "false_dispatch_cases": 24,
+        "hesitation_trials": 72,
+        "intact_turns": 160,
+        "intact_wait_over_800ms": 0,
+        "no_final_commit_before_next_turn_or_timeout": 5,
+        "no_user_cases": 72,
+        "premature_commit_turns": 47,
+        "turns": 240,
+        "turns_with_start": 205,
+        "intact_wait_ms": {
+          "n": 160,
+          "p50": 710,
+          "p95": 730
+        },
+        "detected_start_delay_ms": {
+          "n": 205,
+          "p50": 40,
+          "p95": 2348
+        }
+      },
+      "800": {
+        "barge_cases": 72,
+        "barge_detected_350ms_without_false_start": 15,
+        "barge_false_before_user": 39,
+        "cases": 288,
+        "cut_in_imposed_pause": 24,
+        "false_activation_cases": 24,
+        "false_dispatch_cases": 24,
+        "hesitation_trials": 72,
+        "intact_turns": 166,
+        "intact_wait_over_800ms": 151,
+        "no_final_commit_before_next_turn_or_timeout": 0,
+        "no_user_cases": 72,
+        "premature_commit_turns": 37,
+        "turns": 240,
+        "turns_with_start": 203,
+        "intact_wait_ms": {
+          "n": 166,
+          "p50": 910,
+          "p95": 928
+        },
+        "detected_start_delay_ms": {
+          "n": 203,
+          "p50": 40,
+          "p95": 1954
+        }
+      },
+      "two_stage": {
+        "barge_cases": 72,
+        "barge_detected_350ms_without_false_start": 15,
+        "barge_false_before_user": 39,
+        "cases": 288,
+        "cut_in_imposed_pause": 2,
+        "false_activation_cases": 24,
+        "false_dispatch_cases": 24,
+        "hesitation_trials": 72,
+        "intact_turns": 136,
+        "intact_wait_over_800ms": 96,
+        "no_final_commit_before_next_turn_or_timeout": 26,
+        "no_user_cases": 72,
+        "premature_commit_turns": 28,
+        "turns": 240,
+        "turns_with_start": 185,
+        "intact_wait_ms": {
+          "n": 136,
+          "p50": 1010,
+          "p95": 1020
+        },
+        "last_phrase_provisional_ms": {
+          "n": 231,
+          "p50": 290,
+          "p95": 300
+        },
+        "detected_start_delay_ms": {
+          "n": 185,
+          "p50": 40,
+          "p95": 2628
+        }
+      },
+      "raw_600": {
+        "barge_cases": 72,
+        "barge_detected_350ms_without_false_start": 0,
+        "barge_false_before_user": 72,
+        "cases": 288,
+        "cut_in_imposed_pause": 24,
+        "false_activation_cases": 72,
+        "false_dispatch_cases": 72,
+        "hesitation_trials": 72,
+        "intact_turns": 45,
+        "intact_wait_over_800ms": 0,
+        "no_final_commit_before_next_turn_or_timeout": 5,
+        "no_user_cases": 72,
+        "premature_commit_turns": 59,
+        "turns": 240,
+        "turns_with_start": 102,
+        "intact_wait_ms": {
+          "n": 45,
+          "p50": 720,
+          "p95": 720
+        },
+        "detected_start_delay_ms": {
+          "n": 102,
+          "p50": 620,
+          "p95": 3175
+        }
+      }
+    },
+    "by_scenario": {
+      "180": {
+        "plain": {
+          "cases": 24,
+          "intact_turns": 13,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 11,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 13,
+            "p50": 260,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 180
+          }
+        },
+        "pause_320": {
+          "cases": 24,
+          "cut_in_imposed_pause": 24,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 24,
+          "turns": 24,
+          "turns_with_start": 24,
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_650": {
+          "cases": 24,
+          "cut_in_imposed_pause": 24,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 24,
+          "turns": 24,
+          "turns_with_start": 24,
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_1000": {
+          "cases": 24,
+          "cut_in_imposed_pause": 24,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 24,
+          "turns": 24,
+          "turns_with_start": 24,
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "quiet": {
+          "cases": 24,
+          "intact_turns": 9,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 3,
+          "premature_commit_turns": 15,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 9,
+            "p50": 240,
+            "p95": 290
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 300,
+            "p95": 3520
+          }
+        },
+        "two_turns_1000": {
+          "cases": 24,
+          "intact_turns": 45,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 3,
+          "turns": 48,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 45,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 63
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 15,
+          "barge_false_before_user": 0,
+          "cases": 24,
+          "intact_turns": 13,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 2,
+          "premature_commit_turns": 11,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 13,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 50,
+            "p95": 2743
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 19,
+          "cases": 24,
+          "intact_turns": 2,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 2,
+          "premature_commit_turns": 14,
+          "turns": 24,
+          "turns_with_start": 16,
+          "intact_wait_ms": {
+            "n": 2,
+            "p50": 180,
+            "p95": 270
+          },
+          "detected_start_delay_ms": {
+            "n": 16,
+            "p50": 600,
+            "p95": 3420
+          }
+        },
+        "playback_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 2,
+          "premature_commit_turns": 13,
+          "turns": 24,
+          "turns_with_start": 13,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 280,
+            "p95": 280
+          },
+          "detected_start_delay_ms": {
+            "n": 13,
+            "p50": 2680,
+            "p95": 4380
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        }
+      },
+      "600": {
+        "plain": {
+          "cases": 24,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 710,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 180
+          }
+        },
+        "pause_320": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_650": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "intact_turns": 23,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 23,
+            "p50": 710,
+            "p95": 730
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_1000": {
+          "cases": 24,
+          "cut_in_imposed_pause": 24,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 24,
+          "turns": 24,
+          "turns_with_start": 24,
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "quiet": {
+          "cases": 24,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 2,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 675,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 300,
+            "p95": 3520
+          }
+        },
+        "two_turns_1000": {
+          "cases": 24,
+          "intact_turns": 48,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 48,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 48,
+            "p50": 710,
+            "p95": 730
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 63
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 15,
+          "barge_false_before_user": 0,
+          "cases": 24,
+          "intact_turns": 22,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 2,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 22,
+            "p50": 680,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 50,
+            "p95": 2743
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 19,
+          "cases": 24,
+          "intact_turns": 2,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 6,
+          "turns": 24,
+          "turns_with_start": 7,
+          "intact_wait_ms": {
+            "n": 2,
+            "p50": 665,
+            "p95": 696
+          },
+          "detected_start_delay_ms": {
+            "n": 7,
+            "p50": 640,
+            "p95": 4202
+          }
+        },
+        "playback_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 6,
+          "turns": 24,
+          "turns_with_start": 6,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 700,
+            "p95": 700
+          },
+          "detected_start_delay_ms": {
+            "n": 6,
+            "p50": 670,
+            "p95": 4825
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        }
+      },
+      "800": {
+        "plain": {
+          "cases": 24,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 17,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 910,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 180
+          }
+        },
+        "pause_320": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 920,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_650": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 910,
+            "p95": 930
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_1000": {
+          "cases": 24,
+          "cut_in_imposed_pause": 24,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 24,
+          "turns": 24,
+          "turns_with_start": 24,
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "quiet": {
+          "cases": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 15,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 870,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 300,
+            "p95": 3520
+          }
+        },
+        "two_turns_1000": {
+          "cases": 24,
+          "intact_turns": 48,
+          "intact_wait_over_800ms": 48,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 48,
+          "turns_with_start": 48,
+          "intact_wait_ms": {
+            "n": 48,
+            "p50": 910,
+            "p95": 930
+          },
+          "detected_start_delay_ms": {
+            "n": 48,
+            "p50": 40,
+            "p95": 63
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 15,
+          "barge_false_before_user": 0,
+          "cases": 24,
+          "intact_turns": 23,
+          "intact_wait_over_800ms": 20,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 23,
+            "p50": 880,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 50,
+            "p95": 2743
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 19,
+          "cases": 24,
+          "intact_turns": 2,
+          "intact_wait_over_800ms": 2,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 6,
+          "intact_wait_ms": {
+            "n": 2,
+            "p50": 865,
+            "p95": 896
+          },
+          "detected_start_delay_ms": {
+            "n": 6,
+            "p50": 630,
+            "p95": 2905
+          }
+        },
+        "playback_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 1,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 5,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 900,
+            "p95": 900
+          },
+          "detected_start_delay_ms": {
+            "n": 5,
+            "p50": 460,
+            "p95": 3040
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        }
+      },
+      "two_stage": {
+        "plain": {
+          "cases": 24,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 6,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 630,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 23,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 180
+          }
+        },
+        "pause_320": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 1020,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 24,
+            "p50": 300,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_650": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 1010,
+            "p95": 1030
+          },
+          "last_phrase_provisional_ms": {
+            "n": 24,
+            "p50": 290,
+            "p95": 310
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "pause_1000": {
+          "cases": 24,
+          "cut_in_imposed_pause": 2,
+          "hesitation_trials": 24,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 20,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 1020,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 24,
+            "p50": 300,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 40
+          }
+        },
+        "quiet": {
+          "cases": 24,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 11,
+          "no_final_commit_before_next_turn_or_timeout": 2,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 830,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 21,
+            "p50": 260,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 300,
+            "p95": 3520
+          }
+        },
+        "two_turns_1000": {
+          "cases": 24,
+          "intact_turns": 4,
+          "intact_wait_over_800ms": 2,
+          "no_final_commit_before_next_turn_or_timeout": 22,
+          "premature_commit_turns": 2,
+          "turns": 48,
+          "turns_with_start": 28,
+          "intact_wait_ms": {
+            "n": 4,
+            "p50": 805,
+            "p95": 978
+          },
+          "last_phrase_provisional_ms": {
+            "n": 48,
+            "p50": 290,
+            "p95": 310
+          },
+          "detected_start_delay_ms": {
+            "n": 28,
+            "p50": 40,
+            "p95": 83
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 15,
+          "barge_false_before_user": 0,
+          "cases": 24,
+          "intact_turns": 21,
+          "intact_wait_over_800ms": 8,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 3,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 21,
+            "p50": 640,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 23,
+            "p50": 260,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 50,
+            "p95": 2743
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 19,
+          "cases": 24,
+          "intact_turns": 2,
+          "intact_wait_over_800ms": 1,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 6,
+          "intact_wait_ms": {
+            "n": 2,
+            "p50": 775,
+            "p95": 914
+          },
+          "last_phrase_provisional_ms": {
+            "n": 22,
+            "p50": 260,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 6,
+            "p50": 630,
+            "p95": 2905
+          }
+        },
+        "playback_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 24,
+          "false_activation_cases": 0,
+          "false_dispatch_cases": 0,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 7,
+          "turns": 24,
+          "turns_with_start": 7,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 620,
+            "p95": 620
+          },
+          "last_phrase_provisional_ms": {
+            "n": 22,
+            "p50": 255,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 7,
+            "p50": 880,
+            "p95": 3400
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        }
+      },
+      "raw_600": {
+        "plain": {
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 4,
+          "turns": 24,
+          "turns_with_start": 5,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 670,
+            "p95": 670
+          },
+          "detected_start_delay_ms": {
+            "n": 5,
+            "p50": 2060,
+            "p95": 2944
+          }
+        },
+        "pause_320": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 24,
+          "turns_with_start": 0
+        },
+        "pause_650": {
+          "cases": 24,
+          "cut_in_imposed_pause": 0,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 1,
+          "turns": 24,
+          "turns_with_start": 1,
+          "detected_start_delay_ms": {
+            "n": 1,
+            "p50": 1640,
+            "p95": 1640
+          }
+        },
+        "pause_1000": {
+          "cases": 24,
+          "cut_in_imposed_pause": 24,
+          "hesitation_trials": 24,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 24,
+          "turns": 24,
+          "turns_with_start": 24,
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 1940,
+            "p95": 1977
+          }
+        },
+        "quiet": {
+          "cases": 24,
+          "no_final_commit_before_next_turn_or_timeout": 2,
+          "premature_commit_turns": 12,
+          "turns": 24,
+          "turns_with_start": 12,
+          "detected_start_delay_ms": {
+            "n": 12,
+            "p50": 1710,
+            "p95": 3733
+          }
+        },
+        "two_turns_1000": {
+          "cases": 24,
+          "intact_turns": 24,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "premature_commit_turns": 0,
+          "turns": 48,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 24,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 30,
+            "p95": 67
+          }
+        },
+        "barge_single_path": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 24,
+          "cases": 24,
+          "intact_turns": 18,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 6,
+          "turns": 24,
+          "turns_with_start": 24,
+          "intact_wait_ms": {
+            "n": 18,
+            "p50": 695,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 24,
+            "p50": 40,
+            "p95": 819
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 24,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 6,
+          "turns": 24,
+          "turns_with_start": 6,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 700,
+            "p95": 700
+          },
+          "detected_start_delay_ms": {
+            "n": 6,
+            "p50": 680,
+            "p95": 4375
+          }
+        },
+        "playback_only": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "noise_only": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 24,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 6,
+          "turns": 24,
+          "turns_with_start": 6,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 700,
+            "p95": 700
+          },
+          "detected_start_delay_ms": {
+            "n": 6,
+            "p50": 670,
+            "p95": 4825
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        }
+      },
+      "no_reference": {
+        "barge_single_path": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 1,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 6,
+          "turns": 24,
+          "turns_with_start": 6,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 640,
+            "p95": 640
+          },
+          "last_phrase_provisional_ms": {
+            "n": 23,
+            "p50": 260,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 6,
+            "p50": 400,
+            "p95": 3415
+          }
+        },
+        "barge_multipath": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 7,
+          "turns": 24,
+          "turns_with_start": 7,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 620,
+            "p95": 620
+          },
+          "last_phrase_provisional_ms": {
+            "n": 22,
+            "p50": 255,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 7,
+            "p50": 880,
+            "p95": 3400
+          }
+        },
+        "playback_only": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        },
+        "barge_reflective": {
+          "barge_cases": 24,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 20,
+          "cases": 24,
+          "intact_turns": 1,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 1,
+          "premature_commit_turns": 7,
+          "turns": 24,
+          "turns_with_start": 7,
+          "intact_wait_ms": {
+            "n": 1,
+            "p50": 620,
+            "p95": 620
+          },
+          "last_phrase_provisional_ms": {
+            "n": 22,
+            "p50": 255,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 7,
+            "p50": 860,
+            "p95": 3400
+          }
+        },
+        "playback_only_reflective": {
+          "cases": 24,
+          "false_activation_cases": 24,
+          "false_dispatch_cases": 24,
+          "no_user_cases": 24,
+          "turns": 0
+        }
+      }
+    },
+    "by_language": {
+      "180": {
+        "en": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 24,
+          "cases": 144,
+          "cut_in_imposed_pause": 36,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 46,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 36,
+          "premature_commit_turns": 58,
+          "turns": 120,
+          "turns_with_start": 104,
+          "intact_wait_ms": {
+            "n": 46,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 104,
+            "p50": 40,
+            "p95": 847
+          }
+        },
+        "zh": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 3,
+          "barge_false_before_user": 15,
+          "cases": 144,
+          "cut_in_imposed_pause": 36,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 37,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 10,
+          "no_user_cases": 36,
+          "premature_commit_turns": 81,
+          "turns": 120,
+          "turns_with_start": 117,
+          "intact_wait_ms": {
+            "n": 37,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 117,
+            "p50": 40,
+            "p95": 3004
+          }
+        }
+      },
+      "600": {
+        "en": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 24,
+          "cases": 144,
+          "cut_in_imposed_pause": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 82,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 36,
+          "premature_commit_turns": 14,
+          "turns": 120,
+          "turns_with_start": 96,
+          "intact_wait_ms": {
+            "n": 82,
+            "p50": 710,
+            "p95": 730
+          },
+          "detected_start_delay_ms": {
+            "n": 96,
+            "p50": 40,
+            "p95": 82
+          }
+        },
+        "zh": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 3,
+          "barge_false_before_user": 15,
+          "cases": 144,
+          "cut_in_imposed_pause": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 78,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 5,
+          "no_user_cases": 36,
+          "premature_commit_turns": 33,
+          "turns": 120,
+          "turns_with_start": 109,
+          "intact_wait_ms": {
+            "n": 78,
+            "p50": 710,
+            "p95": 721
+          },
+          "detected_start_delay_ms": {
+            "n": 109,
+            "p50": 40,
+            "p95": 3396
+          }
+        }
+      },
+      "800": {
+        "en": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 24,
+          "cases": 144,
+          "cut_in_imposed_pause": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 84,
+          "intact_wait_over_800ms": 78,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 36,
+          "premature_commit_turns": 12,
+          "turns": 120,
+          "turns_with_start": 96,
+          "intact_wait_ms": {
+            "n": 84,
+            "p50": 910,
+            "p95": 928
+          },
+          "detected_start_delay_ms": {
+            "n": 96,
+            "p50": 40,
+            "p95": 82
+          }
+        },
+        "zh": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 3,
+          "barge_false_before_user": 15,
+          "cases": 144,
+          "cut_in_imposed_pause": 12,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 82,
+          "intact_wait_over_800ms": 73,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 36,
+          "premature_commit_turns": 25,
+          "turns": 120,
+          "turns_with_start": 107,
+          "intact_wait_ms": {
+            "n": 82,
+            "p50": 910,
+            "p95": 920
+          },
+          "detected_start_delay_ms": {
+            "n": 107,
+            "p50": 40,
+            "p95": 3066
+          }
+        }
+      },
+      "two_stage": {
+        "en": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 12,
+          "barge_false_before_user": 24,
+          "cases": 144,
+          "cut_in_imposed_pause": 1,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 73,
+          "intact_wait_over_800ms": 49,
+          "no_final_commit_before_next_turn_or_timeout": 11,
+          "no_user_cases": 36,
+          "premature_commit_turns": 1,
+          "turns": 120,
+          "turns_with_start": 85,
+          "intact_wait_ms": {
+            "n": 73,
+            "p50": 1000,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 120,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 85,
+            "p50": 40,
+            "p95": 88
+          }
+        },
+        "zh": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 3,
+          "barge_false_before_user": 15,
+          "cases": 144,
+          "cut_in_imposed_pause": 1,
+          "false_activation_cases": 12,
+          "false_dispatch_cases": 12,
+          "hesitation_trials": 36,
+          "intact_turns": 63,
+          "intact_wait_over_800ms": 47,
+          "no_final_commit_before_next_turn_or_timeout": 15,
+          "no_user_cases": 36,
+          "premature_commit_turns": 27,
+          "turns": 120,
+          "turns_with_start": 100,
+          "intact_wait_ms": {
+            "n": 63,
+            "p50": 1010,
+            "p95": 1020
+          },
+          "last_phrase_provisional_ms": {
+            "n": 111,
+            "p50": 290,
+            "p95": 300
+          },
+          "detected_start_delay_ms": {
+            "n": 100,
+            "p50": 40,
+            "p95": 3198
+          }
+        }
+      },
+      "raw_600": {
+        "en": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 36,
+          "cases": 144,
+          "cut_in_imposed_pause": 12,
+          "false_activation_cases": 36,
+          "false_dispatch_cases": 36,
+          "hesitation_trials": 36,
+          "intact_turns": 25,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 0,
+          "no_user_cases": 36,
+          "premature_commit_turns": 14,
+          "turns": 120,
+          "turns_with_start": 39,
+          "intact_wait_ms": {
+            "n": 25,
+            "p50": 710,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 39,
+            "p50": 40,
+            "p95": 1940
+          }
+        },
+        "zh": {
+          "barge_cases": 36,
+          "barge_detected_350ms_without_false_start": 0,
+          "barge_false_before_user": 36,
+          "cases": 144,
+          "cut_in_imposed_pause": 12,
+          "false_activation_cases": 36,
+          "false_dispatch_cases": 36,
+          "hesitation_trials": 36,
+          "intact_turns": 20,
+          "intact_wait_over_800ms": 0,
+          "no_final_commit_before_next_turn_or_timeout": 5,
+          "no_user_cases": 36,
+          "premature_commit_turns": 45,
+          "turns": 120,
+          "turns_with_start": 63,
+          "intact_wait_ms": {
+            "n": 20,
+            "p50": 720,
+            "p95": 720
+          },
+          "detected_start_delay_ms": {
+            "n": 63,
+            "p50": 840,
+            "p95": 3580
+          }
+        }
+      }
+    },
+    "frame_processing_us_p50_p95": {
+      "180": [
+        7.9,
+        84.0
+      ],
+      "600": [
+        7.9,
+        83.7
+      ],
+      "800": [
+        7.9,
+        83.7
+      ],
+      "two_stage": [
+        7.9,
+        83.5
+      ],
+      "raw_600": [
+        7.9,
+        83.2
+      ],
+      "no_reference": [
+        4.9,
+        7.5
+      ]
+    }
+  }
+}

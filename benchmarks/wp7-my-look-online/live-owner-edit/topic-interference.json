@@ -1,0 +1,84 @@
+{
+  "type": "Engineering counterfactual. Real photo pixels, scripted opposing controls, no owner choices.",
+  "seed": 42,
+  "train_cats": 12,
+  "train_other": 8,
+  "heldout_cats": 6,
+  "heldout_cat_shoots": 2,
+  "photos_by_topic": {
+    "Cat": 18,
+    "Scenery": 7,
+    "Architecture": 5,
+    "Plants": 2
+  },
+  "topic_matches": 32,
+  "selected_photos": 32,
+  "max_shift": {
+    "fixed": 0.0,
+    "pooled": 4.609116350815697,
+    "scene": 0.0,
+    "memory": 0.0
+  },
+  "results": [
+    {
+      "photo": "DSC03175",
+      "shoot": "10260928",
+      "mean_abs_rendered_Lstar_shift": {
+        "fixed": 0.0,
+        "pooled": 4.609116350815697,
+        "scene": 0.0,
+        "memory": 0.0
+      }
+    },
+    {
+      "photo": "DSC02940",
+      "shoot": "10060925",
+      "mean_abs_rendered_Lstar_shift": {
+        "fixed": 0.0,
+        "pooled": 4.050477621088607,
+        "scene": 0.0,
+        "memory": 0.0
+      }
+    },
+    {
+      "photo": "DSC02908",
+      "shoot": "10060925",
+      "mean_abs_rendered_Lstar_shift": {
+        "fixed": 0.0,
+        "pooled": 4.203047414714564,
+        "scene": 0.0,
+        "memory": 0.0
+      }
+    },
+    {
+      "photo": "DSC03050",
+      "shoot": "10060925",
+      "mean_abs_rendered_Lstar_shift": {
+        "fixed": 0.0,
+        "pooled": 3.4001900021621756,
+        "scene": 0.0,
+        "memory": 0.0
+      }
+    },
+    {
+      "photo": "DSC03162",
+      "shoot": "10260928",
+      "mean_abs_rendered_Lstar_shift": {
+        "fixed": 0.0,
+        "pooled": 4.036897450790361,
+        "scene": 0.0,
+        "memory": 0.0
+      }
+    },
+    {
+      "photo": "DSC03012",
+      "shoot": "10060925",
+      "mean_abs_rendered_Lstar_shift": {
+        "fixed": 0.0,
+        "pooled": 3.4640599057111015,
+        "scene": 0.0,
+        "memory": 0.0
+      }
+    }
+  ]
+}

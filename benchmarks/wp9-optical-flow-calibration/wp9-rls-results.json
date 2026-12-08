@@ -1,0 +1,20 @@
+{
+  "real_luna_cmc_telemetry": {
+    "frames_analyzed": 218,
+    "median_dt_ms": 32.0,
+    "median_inlier_ratio": 1.0,
+    "measured_pan_rate_p95_abs_deg_s": 64.0,
+    "empirical_cmc_noise_deg_s": 0.45
+  },
+  "rls_calibration": {
+    "k_nominal": 1.15,
+    "k_true": 1.48,
+    "k_final_est": 1.4814,
+    "initial_gain_error_pct": 22.3,
+    "final_gain_error_pct": 0.1,
+    "convergence_time_to_5pct_s": 1.52,
+    "max_openloop_drift_nominal_deg": 9.29,
+    "max_openloop_drift_rls_deg": 0.19,
+    "drift_reduction_pct": 98.0
+  }
+}

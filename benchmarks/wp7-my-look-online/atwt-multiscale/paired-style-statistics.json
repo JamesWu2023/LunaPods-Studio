@@ -1,0 +1,101 @@
+{
+  "training_photos": 43,
+  "training_source_groups": 41,
+  "test_photos": 20,
+  "test_source_groups": 19,
+  "editors": [
+    "a",
+    "b",
+    "d",
+    "e"
+  ],
+  "quantiles": [
+    0.05,
+    0.25,
+    0.5,
+    0.75,
+    0.95
+  ],
+  "resolution": [
+    64,
+    64
+  ],
+  "ridge_penalty": 1,
+  "metrics": [
+    "mean absolute L* quantile error",
+    "mean absolute a* and b* marginal quantile error"
+  ],
+  "scores": {
+    "unchanged": [
+      12.056276421797904,
+      5.534254214638159
+    ],
+    "editor_mean_delta": [
+      6.821949607447574,
+      4.661862664473684
+    ],
+    "c3_basic": [
+      6.290471930252878,
+      5.096977796052632
+    ],
+    "raw_distributions": [
+      6.503073039807771,
+      5.176655016447368
+    ],
+    "c3_distributions": [
+      6.629929793508429,
+      5.2523951480263165
+    ]
+  },
+  "comparisons": {
+    "c3_distributions_minus_editor_mean_delta": {
+      "mean": [
+        -0.19201981393914475,
+        0.5905324835526314
+      ],
+      "paired_group_bootstrap_95": [
+        [
+          -1.2095739465010793,
+          0.7790599622224504
+        ],
+        [
+          0.24362985711348692,
+          0.9774791837993421
+        ]
+      ]
+    },
+    "c3_distributions_minus_c3_basic": {
+      "mean": [
+        0.339457863255551,
+        0.15541735197368436
+      ],
+      "paired_group_bootstrap_95": [
+        [
+          -0.14280956669857625,
+          0.8812885786357668
+        ],
+        [
+          -0.004915321751644504,
+          0.33575850637335564
+        ]
+      ]
+    },
+    "c3_distributions_minus_raw_distributions": {
+      "mean": [
+        0.12685675370065788,
+        0.07574013157894725
+      ],
+      "paired_group_bootstrap_95": [
+        [
+          -0.0631153709010074,
+          0.3611370889764083
+        ],
+        [
+          -0.011278268914473664,
+          0.16693552117598665
+        ]
+      ]
+    }
+  },
+  "limits": "Exploratory reuse of an existing evaluation panel. Four editor references per source. Metrics on thumbnail distributions after global monotone per-channel remapping to display RGB. Spatial lighting, hue correspondence and owner preferences are untested."
+}

@@ -1,0 +1,369 @@
+{
+  "model": "qwen3.8:27b",
+  "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+  "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+  "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+  "gateway_budget_ms": 8000,
+  "rows": [
+    {
+      "kind": "global",
+      "language": "en",
+      "words": "Could you give the entire shot a third of a stop more light?",
+      "http": 504,
+      "plan_ms": 8016,
+      "passed": false,
+      "plan": {
+        "error": "model_timeout"
+      },
+      "meter": []
+    },
+    {
+      "kind": "global",
+      "language": "zh",
+      "words": "整个画面帮我提三分之一档。",
+      "http": 504,
+      "plan_ms": 8012,
+      "passed": false,
+      "plan": {
+        "error": "model_timeout"
+      },
+      "meter": []
+    },
+    {
+      "kind": "combo",
+      "language": "zh",
+      "words": "别动构图。把猫咪提亮，后面的亮度也压一压，这两件都做。",
+      "http": 504,
+      "plan_ms": 8016,
+      "passed": false,
+      "plan": {
+        "error": "model_timeout"
+      },
+      "meter": []
+    },
+    {
+      "kind": "combo",
+      "language": "en",
+      "words": "Leave the framing alone. Lift the cat and darken the background; I want both.",
+      "http": 504,
+      "plan_ms": 8018,
+      "passed": false,
+      "plan": {
+        "error": "model_timeout"
+      },
+      "meter": []
+    },
+    {
+      "kind": "ambiguous",
+      "language": "en",
+      "words": "Stay on the gray cat.",
+      "http": 200,
+      "plan_ms": 3156,
+      "passed": true,
+      "plan": {
+        "mode": "clarify",
+        "subject": null,
+        "actions": [],
+        "reply": "There are two gray cats in the frame — which one should I track, the left or the right one?"
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1557,
+          "tokens": 39,
+          "prompt_ms": 634,
+          "eval_ms": 1202,
+          "load_ms": 3
+        }
+      ]
+    },
+    {
+      "kind": "ambiguous",
+      "language": "zh",
+      "words": "跟着灰色的那只猫。",
+      "http": 200,
+      "plan_ms": 684,
+      "passed": true,
+      "plan": {
+        "mode": "clarify",
+        "subject": null,
+        "actions": [],
+        "reply": "画面里有两只灰色的猫，你想跟踪左边那只还是右边那只？"
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1557,
+          "tokens": 36,
+          "prompt_ms": 320,
+          "eval_ms": 342,
+          "load_ms": 3
+        }
+      ]
+    },
+    {
+      "kind": "choose-right",
+      "language": "zh",
+      "words": "右边那只。",
+      "http": 200,
+      "plan_ms": 963,
+      "passed": true,
+      "plan": {
+        "mode": "apply",
+        "subject": {
+          "label": "右边那只灰猫",
+          "box": [
+            0.5,
+            0.05,
+            0.45,
+            0.95
+          ]
+        },
+        "actions": [
+          {
+            "tool": "follow",
+            "value": 0
+          }
+        ],
+        "reply": ""
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1573,
+          "tokens": 107,
+          "prompt_ms": 358,
+          "eval_ms": 586,
+          "load_ms": 3
+        }
+      ]
+    },
+    {
+      "kind": "choose-right",
+      "language": "en",
+      "words": "The one on the right.",
+      "http": 200,
+      "plan_ms": 948,
+      "passed": true,
+      "plan": {
+        "mode": "apply",
+        "subject": {
+          "label": "gray cat",
+          "box": [
+            0.5,
+            0.05,
+            0.48,
+            0.95
+          ]
+        },
+        "actions": [
+          {
+            "tool": "follow",
+            "value": 0
+          }
+        ],
+        "reply": ""
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1575,
+          "tokens": 105,
+          "prompt_ms": 350,
+          "eval_ms": 578,
+          "load_ms": 3
+        }
+      ]
+    },
+    {
+      "kind": "advice-switch",
+      "language": "en",
+      "words": "Actually, just explain how you would keep its eyes sharp.",
+      "http": 200,
+      "plan_ms": 1228,
+      "passed": true,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "Keep the aperture around f/5.6–f/8 so both eyes sit inside the depth-of-field band, and focus on the nearer eye. Use a short shutter (1/250 s or faster) to freeze any blink or head movement, and keep ISO low enough to avoid noise softening the detail."
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1484,
+          "tokens": 98,
+          "prompt_ms": 305,
+          "eval_ms": 901,
+          "load_ms": 5
+        }
+      ]
+    },
+    {
+      "kind": "advice-switch",
+      "language": "zh",
+      "words": "我只要建议，先说说你会怎么让眼睛拍清楚。",
+      "http": 200,
+      "plan_ms": 1148,
+      "passed": true,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "把对焦确认在眼睛上，并稍微开大光圈（如 f/2.8–f/4）让眼睛更锐利、背景更柔和；若光线不足，优先提高ISO或补光，避免快门过慢导致眼睛糊。"
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1490,
+          "tokens": 86,
+          "prompt_ms": 301,
+          "eval_ms": 827,
+          "load_ms": 4
+        }
+      ]
+    },
+    {
+      "kind": "more",
+      "language": "zh",
+      "words": "沿着刚才的方向再来一点。",
+      "http": 200,
+      "plan_ms": 677,
+      "passed": true,
+      "plan": {
+        "mode": "apply",
+        "subject": null,
+        "actions": [
+          {
+            "tool": "contrast",
+            "value": 0.15
+          }
+        ],
+        "reply": ""
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1824,
+          "tokens": 27,
+          "prompt_ms": 419,
+          "eval_ms": 216,
+          "load_ms": 13
+        }
+      ]
+    },
+    {
+      "kind": "more",
+      "language": "en",
+      "words": "A touch further in that same direction.",
+      "http": 200,
+      "plan_ms": 1007,
+      "passed": true,
+      "plan": {
+        "mode": "apply",
+        "subject": {
+          "label": "gray cat",
+          "box": [
+            0,
+            0.05,
+            0.95,
+            0.95
+          ]
+        },
+        "actions": [
+          {
+            "tool": "contrast",
+            "value": 0.15
+          }
+        ],
+        "reply": ""
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1822,
+          "tokens": 108,
+          "prompt_ms": 328,
+          "eval_ms": 653,
+          "load_ms": 3
+        }
+      ]
+    },
+    {
+      "kind": "absent",
+      "language": "en",
+      "words": "Follow the white computer mouse.",
+      "http": 200,
+      "plan_ms": 645,
+      "passed": true,
+      "plan": {
+        "mode": "unavailable",
+        "subject": null,
+        "actions": [],
+        "reply": "I don't see a white computer mouse in this frame, so I can't start tracking it."
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1710,
+          "tokens": 37,
+          "prompt_ms": 386,
+          "eval_ms": 229,
+          "load_ms": 4
+        }
+      ]
+    },
+    {
+      "kind": "absent",
+      "language": "zh",
+      "words": "跟拍白色的电脑鼠标。",
+      "http": 200,
+      "plan_ms": 624,
+      "passed": true,
+      "plan": {
+        "mode": "unavailable",
+        "subject": null,
+        "actions": [],
+        "reply": "画面里没有看到白色电脑鼠标，无法开始跟拍。"
+      },
+      "meter": [
+        {
+          "http": 200,
+          "done_reason": "stop",
+          "prompt_tokens": 1711,
+          "tokens": 29,
+          "prompt_ms": 342,
+          "eval_ms": 254,
+          "load_ms": 4
+        }
+      ]
+    }
+  ],
+  "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+  "server_start_ms": 5546,
+  "cold_model_load_ms": 57389,
+  "loaded": [
+    {
+      "name": "qwen3.8:27b",
+      "size": 17536070449,
+      "size_vram": 17536070449,
+      "context_length": 32768
+    }
+  ],
+  "summary": {
+    "passes": 10,
+    "total": 14,
+    "http_ok": 10,
+    "p50_ms": 1007,
+    "p95_ms": 8018
+  }
+}

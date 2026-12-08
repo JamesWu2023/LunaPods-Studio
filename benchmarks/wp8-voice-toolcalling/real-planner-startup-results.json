@@ -1,0 +1,940 @@
+{
+  "model": "qwen3.8:27b",
+  "protocol": "Eight fresh temporary Ollama and local HTTP gateway instances. A = empty preload with default context, B = empty preload at production 4096. An extra excluded B instance primes Windows file/image caches once. Fixed real JPEG, English text and payload, actual normal 8-second gateway deadline. Two identical admitted requests per measured instance. No model-speed inference from UI or speech. Resource guard before each instance. Measured requests have no delay between the response and the next request except the post-response model-state GET.",
+  "order": "ABBA BAAB",
+  "rows": [
+    {
+      "position": 1,
+      "pair": 1,
+      "arm": "A",
+      "resources": {
+        "vram_free_mib": 30905,
+        "util_pct": 1
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": false,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 6806,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 830,
+                "eval_ms": 332,
+                "load_ms": 5620
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 449,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 67,
+                "eval_ms": 353,
+                "load_ms": 4
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 3014,
+        "cold_model_load_ms": 4989,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17536070449,
+            "size_vram": 17536070449,
+            "context_length": 32768
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 449,
+          "p95_ms": 6806
+        }
+      }
+    },
+    {
+      "position": 2,
+      "pair": 1,
+      "arm": "B",
+      "resources": {
+        "vram_free_mib": 30875,
+        "util_pct": 1
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": true,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 1186,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 823,
+                "eval_ms": 338,
+                "load_ms": 3
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 477,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 74,
+                "eval_ms": 345,
+                "load_ms": 15
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2788,
+        "cold_model_load_ms": 4963,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17278110267,
+            "size_vram": 17278110267,
+            "context_length": 4096
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 477,
+          "p95_ms": 1186
+        }
+      }
+    },
+    {
+      "position": 3,
+      "pair": 2,
+      "arm": "B",
+      "resources": {
+        "vram_free_mib": 30883,
+        "util_pct": 1
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": true,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 1172,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 819,
+                "eval_ms": 327,
+                "load_ms": 3
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 419,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 65,
+                "eval_ms": 329,
+                "load_ms": 4
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2812,
+        "cold_model_load_ms": 4922,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17278110267,
+            "size_vram": 17278110267,
+            "context_length": 4096
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 419,
+          "p95_ms": 1172
+        }
+      }
+    },
+    {
+      "position": 4,
+      "pair": 2,
+      "arm": "A",
+      "resources": {
+        "vram_free_mib": 30902,
+        "util_pct": 2
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": false,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 6564,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 819,
+                "eval_ms": 342,
+                "load_ms": 5378
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 466,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 68,
+                "eval_ms": 371,
+                "load_ms": 4
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2779,
+        "cold_model_load_ms": 4681,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17536070449,
+            "size_vram": 17536070449,
+            "context_length": 32768
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 466,
+          "p95_ms": 6564
+        }
+      }
+    },
+    {
+      "position": 5,
+      "pair": 3,
+      "arm": "B",
+      "resources": {
+        "vram_free_mib": 30876,
+        "util_pct": 1
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": true,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 1301,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 869,
+                "eval_ms": 374,
+                "load_ms": 32
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 489,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 73,
+                "eval_ms": 388,
+                "load_ms": 3
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2843,
+        "cold_model_load_ms": 4920,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17278110267,
+            "size_vram": 17278110267,
+            "context_length": 4096
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 489,
+          "p95_ms": 1301
+        }
+      }
+    },
+    {
+      "position": 6,
+      "pair": 3,
+      "arm": "A",
+      "resources": {
+        "vram_free_mib": 30866,
+        "util_pct": 0
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": false,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 6634,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 818,
+                "eval_ms": 346,
+                "load_ms": 5446
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 459,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 71,
+                "eval_ms": 360,
+                "load_ms": 4
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2795,
+        "cold_model_load_ms": 4910,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17536070449,
+            "size_vram": 17536070449,
+            "context_length": 32768
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 459,
+          "p95_ms": 6634
+        }
+      }
+    },
+    {
+      "position": 7,
+      "pair": 4,
+      "arm": "A",
+      "resources": {
+        "vram_free_mib": 30884,
+        "util_pct": 1
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": false,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 7108,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 819,
+                "eval_ms": 323,
+                "load_ms": 5923
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 430,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 65,
+                "eval_ms": 339,
+                "load_ms": 4
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2779,
+        "cold_model_load_ms": 4922,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17536070449,
+            "size_vram": 17536070449,
+            "context_length": 32768
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 430,
+          "p95_ms": 7108
+        }
+      }
+    },
+    {
+      "position": 8,
+      "pair": 4,
+      "arm": "B",
+      "resources": {
+        "vram_free_mib": 30887,
+        "util_pct": 0
+      },
+      "run": {
+        "model": "qwen3.8:27b",
+        "matchedWarmup": true,
+        "order": "forward categories",
+        "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+        "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+        "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+        "gateway_budget_ms": 8000,
+        "rows": [
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 1344,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 938,
+                "eval_ms": 344,
+                "load_ms": 16
+              }
+            ],
+            "context_after": 4096
+          },
+          {
+            "kind": "global",
+            "language": "en",
+            "words": "Could you give the entire shot a third of a stop more light?",
+            "http": 200,
+            "plan_ms": 429,
+            "passed": true,
+            "plan": {
+              "mode": "apply",
+              "subject": null,
+              "actions": [
+                {
+                  "tool": "exposure",
+                  "value": 0.33
+                }
+              ],
+              "reply": ""
+            },
+            "meter": [
+              {
+                "http": 200,
+                "done_reason": "stop",
+                "prompt_tokens": 1818,
+                "tokens": 59,
+                "prompt_ms": 69,
+                "eval_ms": 333,
+                "load_ms": 3
+              }
+            ],
+            "context_after": 4096
+          }
+        ],
+        "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+        "server_start_ms": 2972,
+        "cold_model_load_ms": 6778,
+        "loaded": [
+          {
+            "name": "qwen3.8:27b",
+            "size": 17278110267,
+            "size_vram": 17278110267,
+            "context_length": 4096
+          }
+        ],
+        "summary": {
+          "passes": 2,
+          "total": 2,
+          "http_ok": 2,
+          "p50_ms": 429,
+          "p95_ms": 1344
+        }
+      }
+    }
+  ],
+  "os_cache_primer": {
+    "model": "qwen3.8:27b",
+    "matchedWarmup": true,
+    "order": "forward categories",
+    "method": "Real POST /v1/camera-plan with local inference. English and Chinese manually written spoken-style transcripts enter normal HTTP validation and routing. Script labels withheld. No ASR/TTS, cloud or actuator.",
+    "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+    "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+    "gateway_budget_ms": 8000,
+    "rows": [
+      {
+        "kind": "global",
+        "language": "en",
+        "words": "Could you give the entire shot a third of a stop more light?",
+        "http": 200,
+        "plan_ms": 1361,
+        "passed": true,
+        "plan": {
+          "mode": "apply",
+          "subject": null,
+          "actions": [
+            {
+              "tool": "exposure",
+              "value": 0.33
+            }
+          ],
+          "reply": ""
+        },
+        "meter": [
+          {
+            "http": 200,
+            "done_reason": "stop",
+            "prompt_tokens": 1818,
+            "tokens": 59,
+            "prompt_ms": 925,
+            "eval_ms": 379,
+            "load_ms": 6
+          }
+        ],
+        "context_after": 4096
+      },
+      {
+        "kind": "global",
+        "language": "en",
+        "words": "Could you give the entire shot a third of a stop more light?",
+        "http": 200,
+        "plan_ms": 491,
+        "passed": true,
+        "plan": {
+          "mode": "apply",
+          "subject": null,
+          "actions": [
+            {
+              "tool": "exposure",
+              "value": 0.33
+            }
+          ],
+          "reply": ""
+        },
+        "meter": [
+          {
+            "http": 200,
+            "done_reason": "stop",
+            "prompt_tokens": 1818,
+            "tokens": 59,
+            "prompt_ms": 99,
+            "eval_ms": 361,
+            "load_ms": 4
+          }
+        ],
+        "context_after": 4096
+      }
+    ],
+    "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+    "server_start_ms": 3157,
+    "cold_model_load_ms": 5310,
+    "loaded": [
+      {
+        "name": "qwen3.8:27b",
+        "size": 17278110267,
+        "size_vram": 17278110267,
+        "context_length": 4096
+      }
+    ],
+    "summary": {
+      "passes": 2,
+      "total": 2,
+      "http_ok": 2,
+      "p50_ms": 491,
+      "p95_ms": 1361
+    }
+  },
+  "by_arm": {
+    "A": {
+      "instances": 4,
+      "median_preroll_ms": 4916,
+      "first_plan_ms": [
+        6806,
+        6564,
+        6634,
+        7108
+      ],
+      "second_plan_ms": [
+        449,
+        466,
+        459,
+        430
+      ],
+      "median_first_ms": 6720,
+      "median_second_ms": 454,
+      "first_pass": 4,
+      "second_pass": 4
+    },
+    "B": {
+      "instances": 4,
+      "median_preroll_ms": 4942.5,
+      "first_plan_ms": [
+        1186,
+        1172,
+        1301,
+        1344
+      ],
+      "second_plan_ms": [
+        477,
+        419,
+        489,
+        429
+      ],
+      "median_first_ms": 1243.5,
+      "median_second_ms": 453,
+      "first_pass": 4,
+      "second_pass": 4
+    }
+  }
+}

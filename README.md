@@ -50,11 +50,12 @@ An edge-first iOS + Node.js camera control system that connects **AirPods Pro** 
 | **`bridge/capture-archive.mjs` & `validation-traces.mjs`** | Chunked take upload, manifest verification, and bounded timing-trace ingestion. |
 | **`bridge/test/`** | 73 zero-dependency Node.js unit & integration tests (`npm test`). |
 
-### Build & Verification (`ios/`, `testing/`, `docs/`)
+### Build, Verification & Open-Source Benchmarks (`ios/`, `testing/`, `benchmarks/`, `docs/`)
 
 - `ios/project.yml` & `ios/build-unsigned-ipa.sh` — XcodeGen specification and unsigned `.ipa` build script.
 - `codemagic.yaml` & `.github/workflows/build-ios-unsigned.yml` — Automated unsigned iOS IPA build pipelines.
-- `testing/0.8.18/` — Swift unit/grounding/tracking verification scripts.
+- `testing/0.8.18/` — Swift unit/grounding/tracking verification scripts (including `OnlineAlgorithmTests.swift` and `AdaptiveThirdsTests.swift` validated on DAVIS 2017).
+- `benchmarks/` — Sanitised offline training/replay scripts, learning curves, and JSON/CSV summaries evaluated on public open-source datasets (**MIT-Adobe FiveK**, **Google FLEURS**, **DAVIS 2017**) plus dual-clock telemetry analysis. Raw third-party media and personal camera footage are intentionally excluded; see [benchmarks/README.md](benchmarks/README.md) for dataset links and reproduction steps.
 - `docs/` — Protocol research, USB/UCD2 notes, and Windows sideloading walkthrough.
 
 ---

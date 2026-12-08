@@ -1,0 +1,78 @@
+{
+  "selection_informed_secondary_analysis": true,
+  "training_photos": 43,
+  "training_source_groups": 41,
+  "heldout_photos": 20,
+  "heldout_source_groups": 19,
+  "editors": [
+    "a",
+    "b",
+    "d",
+    "e"
+  ],
+  "arms": {
+    "A": "c0_basic tone + identity colour",
+    "B": "c3_basic tone + identity colour",
+    "C": "B tone controls + shrunk editor_mean_delta colour"
+  },
+  "tone_policy": "trial.estimate memory, topic-v1, one bucket per editor",
+  "colour_prior_groups": 4,
+  "metrics": {
+    "tone": "Mean absolute L* quantile error",
+    "colour": "Euclidean error in mean a*, mean b*, and mean C*ab"
+  },
+  "arm_means": {
+    "A": {
+      "tone": 8.396883719674667,
+      "colour": 8.089593395783046
+    },
+    "B": {
+      "tone": 8.355152188989697,
+      "colour": 8.09289831399926
+    },
+    "C": {
+      "tone": 8.366118077305766,
+      "colour": 8.28692554740285
+    }
+  },
+  "primary_contrasts": [
+    "B-A tone",
+    "C-B colour"
+  ],
+  "paired_group_bootstrap_95": {
+    "B-A tone": {
+      "mean_difference": -0.041731530684969965,
+      "ci95": [
+        -0.1396355573086917,
+        0.06567429105838582
+      ]
+    },
+    "C-B colour": {
+      "mean_difference": 0.1940272334035905,
+      "ci95": [
+        -0.5075701262811833,
+        0.8978583085241587
+      ]
+    },
+    "C-A tone": {
+      "mean_difference": -0.030765642368898977,
+      "ci95": [
+        -0.13258833270879652,
+        0.08122508287090127
+      ]
+    },
+    "C-A colour": {
+      "mean_difference": 0.1973321516198022,
+      "ci95": [
+        -0.5211396184287579,
+        0.9348939384581348
+      ]
+    }
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 4122027,
+    "unit": "Held-out source group with all photographs and editors together",
+    "interpretation": "Negative differences favour the new arm. Intervals are conditional on the training panel and four editors."
+  }
+}

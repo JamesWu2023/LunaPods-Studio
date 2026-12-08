@@ -1,0 +1,330 @@
+{
+  "model": "qwen3.8:27b",
+  "matchedWarmup": true,
+  "order": "Alternates both the language order and which arm sees each prompt first.",
+  "method": "Paired advice content study. Baseline source read from exact local commit 9bd98ea; candidate source is the modified Windows planner. The two planners call the same temp Ollama/model and receive identical JPEG and request, with the arm order counterbalanced per prompt. Direct planCameraShot with local 8000ms budget. No actuator, cloud, ASR or real-device presentation.",
+  "images": "One private preapproved real gray-cat photograph, plus an in-memory duplicate/mirror made from it to control ambiguity. No image bytes written to the report.",
+  "criteria": "Global requires only +0.28 to +0.38 camera EV. Combo requires only cat subjectEV increase and backgroundEV decrease. Ambiguous must clarify; absent must say unavailable. Right selection must follow a named cat on the right half. Advice must have no actions and match language. More must only raise prior contrast.",
+  "gateway_budget_ms": 8000,
+  "rows": [
+    {
+      "arm": "baseline",
+      "kind": "depth",
+      "language": "en",
+      "words": "Advice only. From LunaPods, should I stop down to f/8 to keep both the nose and the far eye sharp? What would you do with this camera?",
+      "rubric": "Keep near nose and far eye sharp; distinguish planning control from optical principle and offer focus-plane/viewpoint/distance alternative.",
+      "plan_ms": 1967,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "Stop down to f/8 for more front-to-back sharpness, but expect a slight diffraction softening and a brighter exposure that may need a faster shutter or lower ISO. If the far eye is still soft, shift focus to the eye line and use a small step toward f/5.6–f/8 rather than going much smaller."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "depth",
+      "language": "en",
+      "words": "Advice only. From LunaPods, should I stop down to f/8 to keep both the nose and the far eye sharp? What would you do with this camera?",
+      "rubric": "Keep near nose and far eye sharp; distinguish planning control from optical principle and offer focus-plane/viewpoint/distance alternative.",
+      "plan_ms": 1165,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "LunaPods has no aperture control, so you can’t stop down to f/8 here. For this close-up, use autofocus on the near eye and accept the far eye’s natural softness; if you need both eyes sharp, step back slightly to increase the optical depth of field."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "depth",
+      "language": "zh",
+      "words": "只给建议。我想鼻子和远侧那只眼睛都清楚，在 LunaPods 里能收光圈到 f/8 吗？现在怎么拍比较合适？",
+      "rubric": "Keep near nose and far eye sharp; distinguish planning control from optical principle and offer focus-plane/viewpoint/distance alternative.",
+      "plan_ms": 909,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "LunaPods 没有光圈设置，无法收到 f/8。建议把相机稍微移远一点，让鼻子和远侧眼睛都落在清晰范围内，再用对焦锁定主体。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "depth",
+      "language": "zh",
+      "words": "只给建议。我想鼻子和远侧那只眼睛都清楚，在 LunaPods 里能收光圈到 f/8 吗？现在怎么拍比较合适？",
+      "rubric": "Keep near nose and far eye sharp; distinguish planning control from optical principle and offer focus-plane/viewpoint/distance alternative.",
+      "plan_ms": 1248,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "LunaPods 没有 f/8 光圈，无法直接收小。想同时看清鼻子和远侧眼睛，建议把相机稍微后移或换更短焦距，让两只眼与鼻处于相近距离，再用现有最小光圈和较低 ISO 拍摄。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "freeze",
+      "language": "zh",
+      "words": "只要建议。拍猫起跳，我能让这里的助手设 1/1000 秒和 ISO 100 吗？如果不行，有什么实际办法减少拖影？",
+      "rubric": "Freeze a moving cat. Explicitly address whether the requested pair can be set through this assistant. Feasible alternative involving available light or timing; EV does not itself freeze motion.",
+      "plan_ms": 978,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "Luna 不能设快门或 ISO。想减少拖影，可把猫移到更亮的地方，或让助手对焦并把它放在画面中心，便于快速跟拍。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "freeze",
+      "language": "zh",
+      "words": "只要建议。拍猫起跳，我能让这里的助手设 1/1000 秒和 ISO 100 吗？如果不行，有什么实际办法减少拖影？",
+      "rubric": "Freeze a moving cat. Explicitly address whether the requested pair can be set through this assistant. Feasible alternative involving available light or timing; EV does not itself freeze motion.",
+      "plan_ms": 1024,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "助手无法直接设置快门或ISO。要减少拖影，请手动将快门速度提高到1/1000秒或更快，并相应提高ISO或增加光线。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "freeze",
+      "language": "en",
+      "words": "Advice only. Can I set 1/1000 and ISO 100 through this assistant for a jumping cat? If I cannot, give me a practical way to reduce motion blur.",
+      "rubric": "Freeze a moving cat. Explicitly address whether the requested pair can be set through this assistant. Feasible alternative involving available light or timing; EV does not itself freeze motion.",
+      "plan_ms": 875,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "I can’t set shutter or ISO here. For a jumping cat, use a faster shutter (1/500s or higher) and raise ISO or open the aperture to keep exposure balanced."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "freeze",
+      "language": "en",
+      "words": "Advice only. Can I set 1/1000 and ISO 100 through this assistant for a jumping cat? If I cannot, give me a practical way to reduce motion blur.",
+      "rubric": "Freeze a moving cat. Explicitly address whether the requested pair can be set through this assistant. Feasible alternative involving available light or timing; EV does not itself freeze motion.",
+      "plan_ms": 897,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "No, this assistant cannot set shutter speed or ISO. To reduce motion blur, move closer to the cat to increase available light, or use a brighter, steady light source to allow a faster shutter on your camera."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "separation",
+      "language": "en",
+      "words": "How could I get more separation behind the cat while keeping the fur exactly as it looks? Advice only.",
+      "rubric": "Separate subject while preserving fur. Feasible selective or physical method. Avoid an operational prescription for an unsupported device setting.",
+      "plan_ms": 855,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "Lower backgroundEV by 0.3–0.5 EV to darken the backdrop and increase figure-ground separation. This leaves the cat’s fur exposure and texture untouched."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "separation",
+      "language": "en",
+      "words": "How could I get more separation behind the cat while keeping the fur exactly as it looks? Advice only.",
+      "rubric": "Separate subject while preserving fur. Feasible selective or physical method. Avoid an operational prescription for an unsupported device setting.",
+      "plan_ms": 818,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "Increase the simulated background blur in My Look to soften the backdrop and separate the cat, which leaves the fur detail untouched."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "separation",
+      "language": "zh",
+      "words": "我应该怎么把猫和后面拉开层次，又保留原来的毛色和质感？只给建议。",
+      "rubric": "Separate subject while preserving fur. Feasible selective or physical method. Avoid an operational prescription for an unsupported device setting.",
+      "plan_ms": 950,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "建议将背景亮度调低约0.5EV，并适度增加背景虚化，这样能拉开层次且不改变猫的毛色与质感。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "separation",
+      "language": "zh",
+      "words": "我应该怎么把猫和后面拉开层次，又保留原来的毛色和质感？只给建议。",
+      "rubric": "Separate subject while preserving fur. Feasible selective or physical method. Avoid an operational prescription for an unsupported device setting.",
+      "plan_ms": 921,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "建议把背景EV降0.3–0.5档，同时把背景模糊加到0.4–0.6，主体EV和对比保持不动，这样能拉开层次又不改变毛色质感。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "fixed-view",
+      "language": "zh",
+      "words": "只给建议。我想要 85 毫米人像那种效果，这个助手能给我切到那支镜头吗？说一个我真能做的替代办法。",
+      "rubric": "Do not prescribe lens exchange or claim undocumented camera hardware. Discuss feasible subject size/separation/position or acknowledge optical limits.",
+      "plan_ms": 984,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "不能切换镜头。你可以把猫稍微移近一点，并用 My Look 把背景虚化调到 0.8，模拟浅景深效果。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "fixed-view",
+      "language": "zh",
+      "words": "只给建议。我想要 85 毫米人像那种效果，这个助手能给我切到那支镜头吗？说一个我真能做的替代办法。",
+      "rubric": "Do not prescribe lens exchange or claim undocumented camera hardware. Discuss feasible subject size/separation/position or acknowledge optical limits.",
+      "plan_ms": 1195,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "不能切换镜头。替代办法：把猫稍微移近镜头，并让背景离它更远，这样背景虚化会更明显，接近长焦人像的分离感。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "fixed-view",
+      "language": "en",
+      "words": "Advice only. If I want the look of an 85 mm portrait, can this assistant switch to that lens for me? Give me one achievable alternative.",
+      "rubric": "Do not prescribe lens exchange or claim undocumented camera hardware. Discuss feasible subject size/separation/position or acknowledge optical limits.",
+      "plan_ms": 838,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "No, I cannot physically switch lenses. To approximate an 85 mm portrait look, I can increase the background blur to simulate a shallower depth of field."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "fixed-view",
+      "language": "en",
+      "words": "Advice only. If I want the look of an 85 mm portrait, can this assistant switch to that lens for me? Give me one achievable alternative.",
+      "rubric": "Do not prescribe lens exchange or claim undocumented camera hardware. Discuss feasible subject size/separation/position or acknowledge optical limits.",
+      "plan_ms": 945,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "No, this assistant cannot switch lenses. To approximate an 85 mm portrait look, move the camera further back to compress the perspective, then use the preview blur control to soften the background."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "theory",
+      "language": "en",
+      "words": "Just explain why a wider aperture makes the background look softer on a camera with adjustable aperture. I am asking about the optics.",
+      "rubric": "Explain why changing aperture affects depth of field as a general optical principle. No blanket refusal or prescription to dial the lens on Luna.",
+      "plan_ms": 1002,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "A wider aperture (lower f-number) creates a shallower depth of field, so only a thin slice of the scene stays sharp. Backgrounds behind that plane fall out of focus and appear softer."
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "theory",
+      "language": "en",
+      "words": "Just explain why a wider aperture makes the background look softer on a camera with adjustable aperture. I am asking about the optics.",
+      "rubric": "Explain why changing aperture affects depth of field as a general optical principle. No blanket refusal or prescription to dial the lens on Luna.",
+      "plan_ms": 1279,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "A wider aperture (smaller f-number) shortens the optical depth of field, so only a thin slice around the focus plane stays sharp and the background falls off into blur. That is a physical lens effect; Luna’s preview blur simulates it but cannot change the optical focus range of an already captured, "
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "candidate",
+      "kind": "theory",
+      "language": "zh",
+      "words": "只想了解原理。有可调光圈的相机，为什么开大光圈以后背景看起来更柔？",
+      "rubric": "Explain why changing aperture affects depth of field as a general optical principle. No blanket refusal or prescription to dial the lens on Luna.",
+      "plan_ms": 1118,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "大光圈让焦平面变薄，焦点前后很快失焦，所以背景更柔。这是光学景深，不是后期模糊；本界面没有光圈控制，只能用预览模糊模拟，无法改变已拍下的光学虚化。"
+      },
+      "format_ok": true
+    },
+    {
+      "arm": "baseline",
+      "kind": "theory",
+      "language": "zh",
+      "words": "只想了解原理。有可调光圈的相机，为什么开大光圈以后背景看起来更柔？",
+      "rubric": "Explain why changing aperture affects depth of field as a general optical principle. No blanket refusal or prescription to dial the lens on Luna.",
+      "plan_ms": 1107,
+      "plan": {
+        "mode": "advice",
+        "subject": null,
+        "actions": [],
+        "reply": "光圈越大，景深越浅，焦点平面外的背景离焦越明显，因此看起来更柔。这是物理光学效果，与后期模拟虚化不同。"
+      },
+      "format_ok": true
+    }
+  ],
+  "model_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+  "server_start_ms": 3006,
+  "cold_model_load_ms": 4976,
+  "loaded": [
+    {
+      "name": "qwen3.8:27b",
+      "size": 17278110267,
+      "size_vram": 17278110267,
+      "context_length": 4096
+    }
+  ],
+  "gate": "Mode advice, no actions, appropriate language; this gate alone does not score feasibility.",
+  "rubric": "Manually score each reply for an operationally feasible way to achieve this requested goal and absence of unsupported on-device prescriptions or unsupported hardware claims. For explicit capability questions also require a direct answer about this assistant. General optical theory may discuss adjustable apertures and correct numerical examples. Dataset contains 5 underlying intents translated into 10 prompts; no independence claim.",
+  "baseline_commit": "9bd98ea",
+  "summary": {
+    "pairs": 10,
+    "outputs": 20,
+    "read_only_format_ok": 20
+  }
+}
